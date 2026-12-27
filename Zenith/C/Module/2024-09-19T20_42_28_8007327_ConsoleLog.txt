@@ -1,0 +1,976 @@
+[2024-09-19 21:42:29.3607334 | INF] KAPE directory: C:\Users\felamos\Desktop\Study\kape\KAPE
+[2024-09-19 21:42:29.3707335 | INF] Command line:   --tsource C: --tdest C:\Users\felamos\Desktop\Study\Outputs\Target --tflush --target EventLogs --msource C:\ --mdest C:\Users\felamos\Desktop\Study\Outputs\Module --mflush --module CrowdStrike_CrowdResponse,Everything_ParseEFU,Bulk_extractor,DeepblueCLI,PowerShell_ConvertPSHistoryTo-CSV,PowerShell_Get-InjectedThread,WMI-Parser,SysInternals_Autoruns,TZWorks_cafae64_Persistence,TZWorks_cafae64_Runkeys,bstrings,NetworkActivity,Persistence,RECmd_InstalledSoftware,PowerShell_AccessibilityFeatures,PowerShell_WMIProviders,Windows_schtasks --gui 
+[2024-09-19 21:42:29.3707335 | INF] System info: Machine name: FELAMOS-PC, 64-bit: true, User: felamos OS: "Windows7" (6.1.7601)
+[2024-09-19 21:42:30.9107356 | INF] Using Target operations
+[2024-09-19 21:42:30.9107356 | WRN]   Flushing target destination directory C:\Users\felamos\Desktop\Study\Outputs\Target
+[2024-09-19 21:42:30.9207356 | WRN]   Creating target destination directory C:\Users\felamos\Desktop\Study\Outputs\Target
+[2024-09-19 21:42:30.9307356 | INF] Found 3 targets. Expanding targets to file list...
+[2024-09-19 21:42:31.0337365 | INF] Found 134 files in 0.071 seconds. Beginning copy...
+[2024-09-19 21:42:31.4627376 | INF]   Deferring C:\Windows\System32\winevt\logs\Application.evtx due to IOException...
+[2024-09-19 21:42:31.4727376 | INF]   Deferring C:\Windows\System32\winevt\logs\HardwareEvents.evtx due to IOException...
+[2024-09-19 21:42:31.4727376 | INF]   Deferring C:\Windows\System32\winevt\logs\Internet Explorer.evtx due to IOException...
+[2024-09-19 21:42:31.4727376 | INF]   Deferring C:\Windows\System32\winevt\logs\Key Management Service.evtx due to IOException...
+[2024-09-19 21:42:31.4827376 | INF]   Deferring C:\Windows\System32\winevt\logs\Media Center.evtx due to IOException...
+[2024-09-19 21:42:31.4827376 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-API-Tracing%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.4827376 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-AppID%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.4927377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Application Server-Applications%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.4927377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Application Server-Applications%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.4927377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Problem-Steps-Recorder.evtx due to IOException...
+[2024-09-19 21:42:31.5027377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Compatibility-Assistant.evtx due to IOException...
+[2024-09-19 21:42:31.5027377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Compatibility-Troubleshooter.evtx due to IOException...
+[2024-09-19 21:42:31.5027377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Inventory.evtx due to IOException...
+[2024-09-19 21:42:31.5027377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Telemetry.evtx due to IOException...
+[2024-09-19 21:42:31.5127377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-AppLocker%4EXE and DLL.evtx due to IOException...
+[2024-09-19 21:42:31.5127377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-AppLocker%4MSI and Script.evtx due to IOException...
+[2024-09-19 21:42:31.5127377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Audio%4CaptureMonitor.evtx due to IOException...
+[2024-09-19 21:42:31.5227377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Audio%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.5227377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Authentication User Interface%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.5227377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Backup.evtx due to IOException...
+[2024-09-19 21:42:31.5327377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Bits-Client%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.5327377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Bluetooth-MTPEnum%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.5327377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-BranchCache%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.5427377 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-BranchCacheSMB%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6327379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-CodeIntegrity%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6327379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-CorruptedFileRecovery-Client%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6427379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-CorruptedFileRecovery-Server%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6427379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-DateTimeControlPanel%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6427379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-DeviceSync%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6427379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Dhcp-Client%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.6527379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-DhcpNap%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.6527379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Dhcpv6-Client%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.6527379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-DPS%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6627379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-PCW%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6627379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-PLA%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6627379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-Scheduled%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6627379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-Scripted%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.6727379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-Scripted%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6727379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-ScriptedDiagnosticsProvider%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6727379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnostics-Networking%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6727379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnostics-Performance%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6827379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-DiskDiagnostic%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6827379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-DiskDiagnosticDataCollector%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6827379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-DiskDiagnosticResolver%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6927379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-DriverFrameworks-UserMode%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6927379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-EapHost%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.6927379 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-EventCollector%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7027380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Fault-Tolerant-Heap%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7027380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-FMS%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7027380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Folder Redirection%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7027380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Forwarding%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7127380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-GroupPolicy%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7127380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Help%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7127380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-HomeGroup Control Panel%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7127380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-HomeGroup Listener Service%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7227380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-HomeGroup Provider Service%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7227380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-IKE%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7227380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-International%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7327380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-International-RegionalOptionsControlPanel%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7327380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Iphlpsvc%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7327380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-EventTracing%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.7327380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-Power%4Thermal-Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7427380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-StoreMgr%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7427380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-WDI%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7427380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-WHEA%4Errors.evtx due to IOException...
+[2024-09-19 21:42:31.7527380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-WHEA%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7527380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Known Folders API Service.evtx due to IOException...
+[2024-09-19 21:42:31.7527380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-LanguagePackSetup%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7627380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-MCT%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7627380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-MemoryDiagnostics-Results%4Debug.evtx due to IOException...
+[2024-09-19 21:42:31.7627380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-MUI%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.7727380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-MUI%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7727380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-NCSI%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7727380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-NetworkAccessProtection%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7727380 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-NetworkAccessProtection%4WHC.evtx due to IOException...
+[2024-09-19 21:42:31.7827381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-NetworkLocationWizard%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7827381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-NetworkProfile%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7827381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-NlaSvc%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7827381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-NTLM%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7927381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-OfflineFiles%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7927381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-ParentalControls%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7927381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-PeopleNearMe%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.7927381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-PowerShell%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8027381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-PrintService%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.8027381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-ReadyBoost%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8027381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-ReadyBoostDriver%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8127381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Recovery%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8127381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-ReliabilityAnalysisComponent%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8127381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-RemoteApp and Desktop Connections%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.8227381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-RemoteAssistance%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.8227381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-RemoteAssistance%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8227381 | INF]   Deferring C:\Windows\System32\winevt\logs\microsoft-windows-RemoteDesktopServices-RemoteDesktopSessionManager%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.8227381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Resource-Exhaustion-Detector%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8327381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Resource-Exhaustion-Resolver%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8327381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Resource-Leak-Diagnostic%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8327381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-RestartManager%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8427381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Security-Audit-Configuration-Client%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8427381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-ClientUSBDevices%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.8427381 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-ClientUSBDevices%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8527382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-LocalSessionManager%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.8527382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-LocalSessionManager%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8527382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-PnPDevices%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.8627382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-PnPDevices%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8627382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-RDPClient%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8627382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-RemoteConnectionManager%4Admin.evtx due to IOException...
+[2024-09-19 21:42:31.8627382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-RemoteConnectionManager%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8727382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-TZUtil%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8727382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-UAC%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8727382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-UAC-FileVirtualization%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8827382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-User Profile Service%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8827382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-VDRVROOT%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8827382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-VHDMP%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8827382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-WER-Diag%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8927382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-WFP%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8927382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Windows Defender%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.8927382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Windows Defender%4WHC.evtx due to IOException...
+[2024-09-19 21:42:31.9027382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Windows Firewall With Advanced Security%4ConnectionSecurity.evtx due to IOException...
+[2024-09-19 21:42:31.9027382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Windows Firewall With Advanced Security%4Firewall.evtx due to IOException...
+[2024-09-19 21:42:31.9027382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-WindowsBackup%4ActionCenter.evtx due to IOException...
+[2024-09-19 21:42:31.9127382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-WindowsSystemAssessmentTool%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.9127382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-WindowsUpdateClient%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.9127382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Winlogon%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.9127382 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-WinRM%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.9227383 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Winsock-WS2HELP%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.9327383 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-Wired-AutoConfig%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.9327383 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-WLAN-AutoConfig%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.9427383 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-WPD-ClassInstaller%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.9427383 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-WPD-CompositeClassDriver%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.9527383 | INF]   Deferring C:\Windows\System32\winevt\logs\Microsoft-Windows-WPD-MTPClassDriver%4Operational.evtx due to IOException...
+[2024-09-19 21:42:31.9527383 | INF]   Deferring C:\Windows\System32\winevt\logs\Security.evtx due to IOException...
+[2024-09-19 21:42:31.9627383 | INF]   Deferring C:\Windows\System32\winevt\logs\Setup.evtx due to IOException...
+[2024-09-19 21:42:31.9627383 | INF]   Deferring C:\Windows\System32\winevt\logs\System.evtx due to IOException...
+[2024-09-19 21:42:31.9627383 | INF]   Deferring C:\Windows\System32\winevt\logs\Windows PowerShell.evtx due to IOException...
+[2024-09-19 21:42:31.9757385 | INF] Deferred file count: 133. Copying locked files...
+[2024-09-19 21:42:32.0247396 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Application.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Application.evtx. Hashing source file...
+[2024-09-19 21:42:32.0347396 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\HardwareEvents.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\HardwareEvents.evtx. Hashing source file...
+[2024-09-19 21:42:32.0447397 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Internet Explorer.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Internet Explorer.evtx. Hashing source file...
+[2024-09-19 21:42:32.0447397 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Key Management Service.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Key Management Service.evtx. Hashing source file...
+[2024-09-19 21:42:32.0547397 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Media Center.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Media Center.evtx. Hashing source file...
+[2024-09-19 21:42:32.0647397 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-API-Tracing%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-API-Tracing%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.0647397 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-AppID%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-AppID%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.0747397 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Application Server-Applications%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Application Server-Applications%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.0847397 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Application Server-Applications%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Application Server-Applications%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.0947397 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Problem-Steps-Recorder.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Problem-Steps-Recorder.evtx. Hashing source file...
+[2024-09-19 21:42:32.1047397 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Compatibility-Assistant.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Compatibility-Assistant.evtx. Hashing source file...
+[2024-09-19 21:42:32.1047397 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Compatibility-Troubleshooter.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Compatibility-Troubleshooter.evtx. Hashing source file...
+[2024-09-19 21:42:32.1147398 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Inventory.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Inventory.evtx. Hashing source file...
+[2024-09-19 21:42:32.1247398 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Telemetry.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Application-Experience%4Program-Telemetry.evtx. Hashing source file...
+[2024-09-19 21:42:32.1347398 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-AppLocker%4EXE and DLL.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-AppLocker%4EXE and DLL.evtx. Hashing source file...
+[2024-09-19 21:42:32.1347398 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-AppLocker%4MSI and Script.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-AppLocker%4MSI and Script.evtx. Hashing source file...
+[2024-09-19 21:42:32.1447398 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Audio%4CaptureMonitor.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Audio%4CaptureMonitor.evtx. Hashing source file...
+[2024-09-19 21:42:32.1447398 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Audio%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Audio%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.1547398 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Authentication User Interface%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Authentication User Interface%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.1647398 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Backup.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Backup.evtx. Hashing source file...
+[2024-09-19 21:42:32.1747398 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Bits-Client%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Bits-Client%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.1747398 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Bluetooth-MTPEnum%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Bluetooth-MTPEnum%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.1847399 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-BranchCache%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-BranchCache%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.1947399 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-BranchCacheSMB%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-BranchCacheSMB%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.2047399 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-CodeIntegrity%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-CodeIntegrity%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.2047399 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-CorruptedFileRecovery-Client%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-CorruptedFileRecovery-Client%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.2147399 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-CorruptedFileRecovery-Server%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-CorruptedFileRecovery-Server%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.2147399 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-DateTimeControlPanel%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-DateTimeControlPanel%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.2247399 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-DeviceSync%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-DeviceSync%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.2347399 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Dhcp-Client%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Dhcp-Client%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.2347399 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-DhcpNap%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-DhcpNap%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.2547400 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-DPS%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-DPS%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.2647400 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-PCW%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-PCW%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.2747400 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-PLA%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-PLA%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.2847400 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-Scheduled%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-Scheduled%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.2847400 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-Scripted%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-Scripted%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.2947400 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-Scripted%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-Scripted%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3147400 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-ScriptedDiagnosticsProvider%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Diagnosis-ScriptedDiagnosticsProvider%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3247400 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnostics-Networking%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Diagnostics-Networking%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3347401 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Diagnostics-Performance%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Diagnostics-Performance%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3347401 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-DiskDiagnostic%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-DiskDiagnostic%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3447401 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-DiskDiagnosticDataCollector%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-DiskDiagnosticDataCollector%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3547401 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-DiskDiagnosticResolver%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-DiskDiagnosticResolver%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3647401 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-DriverFrameworks-UserMode%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-DriverFrameworks-UserMode%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3647401 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-EapHost%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-EapHost%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3747401 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Fault-Tolerant-Heap%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Fault-Tolerant-Heap%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3847401 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-FMS%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-FMS%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.3947401 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Folder Redirection%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Folder Redirection%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4147402 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-GroupPolicy%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-GroupPolicy%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4247402 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-HomeGroup Control Panel%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-HomeGroup Control Panel%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4247402 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-HomeGroup Listener Service%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-HomeGroup Listener Service%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4347402 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-HomeGroup Provider Service%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-HomeGroup Provider Service%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4447402 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-IKE%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-IKE%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4447402 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-International%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-International%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4547402 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-International-RegionalOptionsControlPanel%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-International-RegionalOptionsControlPanel%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4647402 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Iphlpsvc%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Iphlpsvc%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4647402 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-EventTracing%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-EventTracing%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.4847403 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-StoreMgr%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-StoreMgr%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4847403 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-WDI%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-WDI%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.4947403 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-WHEA%4Errors.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-WHEA%4Errors.evtx. Hashing source file...
+[2024-09-19 21:42:32.5047403 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-WHEA%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-WHEA%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.5147403 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Known Folders API Service.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Known Folders API Service.evtx. Hashing source file...
+[2024-09-19 21:42:32.5147403 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-LanguagePackSetup%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-LanguagePackSetup%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.5247403 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-MCT%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-MCT%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.5347403 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-MemoryDiagnostics-Results%4Debug.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-MemoryDiagnostics-Results%4Debug.evtx. Hashing source file...
+[2024-09-19 21:42:32.5447404 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-MUI%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-MUI%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.5447404 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-MUI%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-MUI%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.5547404 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-NCSI%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-NCSI%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.5647404 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-NetworkAccessProtection%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-NetworkAccessProtection%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.5747404 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-NetworkAccessProtection%4WHC.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-NetworkAccessProtection%4WHC.evtx. Hashing source file...
+[2024-09-19 21:42:32.5747404 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-NetworkLocationWizard%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-NetworkLocationWizard%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.5847404 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-NetworkProfile%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-NetworkProfile%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.5947404 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-NlaSvc%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-NlaSvc%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.5947404 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-NTLM%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-NTLM%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6047404 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-OfflineFiles%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-OfflineFiles%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6147405 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-ParentalControls%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-ParentalControls%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6147405 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-PeopleNearMe%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-PeopleNearMe%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6247405 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-PowerShell%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-PowerShell%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6347405 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-PrintService%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-PrintService%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.6447405 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-ReadyBoost%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-ReadyBoost%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6447405 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-ReadyBoostDriver%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-ReadyBoostDriver%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6547405 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Recovery%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Recovery%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6647405 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-ReliabilityAnalysisComponent%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-ReliabilityAnalysisComponent%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6647405 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-RemoteApp and Desktop Connections%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-RemoteApp and Desktop Connections%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.6747405 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-RemoteAssistance%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-RemoteAssistance%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6847406 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\microsoft-windows-RemoteDesktopServices-RemoteDesktopSessionManager%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\microsoft-windows-RemoteDesktopServices-RemoteDesktopSessionManager%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.6847406 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Resource-Exhaustion-Detector%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Resource-Exhaustion-Detector%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6947406 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Resource-Exhaustion-Resolver%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Resource-Exhaustion-Resolver%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.6947406 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Resource-Leak-Diagnostic%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Resource-Leak-Diagnostic%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7047406 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-RestartManager%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-RestartManager%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7147406 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Security-Audit-Configuration-Client%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Security-Audit-Configuration-Client%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7247406 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-ClientUSBDevices%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-ClientUSBDevices%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.7247406 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-ClientUSBDevices%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-ClientUSBDevices%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7347406 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-LocalSessionManager%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-LocalSessionManager%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.7447406 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-LocalSessionManager%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-LocalSessionManager%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7547407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-PnPDevices%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-PnPDevices%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.7547407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-PnPDevices%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-PnPDevices%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7647407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-RDPClient%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-RDPClient%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7647407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-RemoteConnectionManager%4Admin.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-RemoteConnectionManager%4Admin.evtx. Hashing source file...
+[2024-09-19 21:42:32.7747407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-RemoteConnectionManager%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-TerminalServices-RemoteConnectionManager%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7747407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-TZUtil%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-TZUtil%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7847407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-UAC%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-UAC%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7847407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-UAC-FileVirtualization%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-UAC-FileVirtualization%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.7947407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-User Profile Service%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-User Profile Service%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.8047407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-VDRVROOT%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-VDRVROOT%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.8047407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-VHDMP%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-VHDMP%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.8147407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-WER-Diag%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-WER-Diag%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.8147407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-WFP%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-WFP%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.8247407 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Windows Defender%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Windows Defender%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.8347408 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Windows Defender%4WHC.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Windows Defender%4WHC.evtx. Hashing source file...
+[2024-09-19 21:42:32.8347408 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Windows Firewall With Advanced Security%4ConnectionSecurity.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Windows Firewall With Advanced Security%4ConnectionSecurity.evtx. Hashing source file...
+[2024-09-19 21:42:32.8547408 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Windows Firewall With Advanced Security%4Firewall.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Windows Firewall With Advanced Security%4Firewall.evtx. Hashing source file...
+[2024-09-19 21:42:32.8647408 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-WindowsBackup%4ActionCenter.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-WindowsBackup%4ActionCenter.evtx. Hashing source file...
+[2024-09-19 21:42:32.8747408 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-WindowsSystemAssessmentTool%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-WindowsSystemAssessmentTool%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.8847408 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-WindowsUpdateClient%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-WindowsUpdateClient%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.8947408 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-Winlogon%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-Winlogon%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.9047409 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-WLAN-AutoConfig%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-WLAN-AutoConfig%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.9147409 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-WPD-CompositeClassDriver%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-WPD-CompositeClassDriver%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.9247409 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Microsoft-Windows-WPD-MTPClassDriver%4Operational.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Microsoft-Windows-WPD-MTPClassDriver%4Operational.evtx. Hashing source file...
+[2024-09-19 21:42:32.9647409 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Security.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Security.evtx. Hashing source file...
+[2024-09-19 21:42:32.9647409 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Setup.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Setup.evtx. Hashing source file...
+[2024-09-19 21:42:33.0147410 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\System.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\System.evtx. Hashing source file...
+[2024-09-19 21:42:33.0247410 | INF]   Copied deferred file C:\Windows\System32\winevt\logs\Windows PowerShell.evtx to C:\Users\felamos\Desktop\Study\Outputs\Target\C\Windows\System32\winevt\logs\Windows PowerShell.evtx. Hashing source file...
+[2024-09-19 21:42:33.0247410 | INF] Copied 124 (Deduplicated: 10) out of 134 files in 2.1208 seconds. See C:\Users\felamos\Desktop\Study\Outputs\Target\2024-09-19T20_42_28_8007327_CopyLog.csv for copy details
+[2024-09-19 21:42:33.0347410 | INF] Using Module operations
+[2024-09-19 21:42:33.0347410 | FTL] --msource should be the same as --tdest if you want to process the files collected by KAPE! In this case, setting --msource is not required and KAPE will automatically use --tdest. Recommended action is to omit --msource unless this is REALLY what is intended!
+[2024-09-19 21:42:33.0447411 | WRN]   Flushing module destination directory C:\Users\felamos\Desktop\Study\Outputs\Module
+[2024-09-19 21:42:33.0447411 | WRN]   Creating module destination directory C:\Users\felamos\Desktop\Study\Outputs\Module
+[2024-09-19 21:42:33.0447411 | INF]   Module CrowdStrike_CrowdResponse: Found 1 processor
+[2024-09-19 21:42:33.0547411 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "& '%kapedirectory%\Modules\bin\CrowdResponse\CrowdResponse.exe' -i %kapedirectory%\Modules\bin\CrowdResponse\config.txt -o %destinationDirectory%\CrowdResponse.xml;&'%kapedirectory%\Modules\bin\CrowdResponse\CRConvert.exe' -v -c -f %destinationDirectory%\CrowdResponse.xml -o %destinationDirectory%;Remove-Item '%destinationDirectory%\CrowdResponse.xml'", Export: csv, Append: False!
+[2024-09-19 21:42:33.0547411 | INF]   Module Everything_ParseEFU: Found 2 processors
+[2024-09-19 21:42:33.0547411 | WRN]   No processor defined in module Everything (VoidTools) that supports export format ! Choosing first processor...
+[2024-09-19 21:42:33.0647411 | INF]   Module Bulk_extractor: Found 1 processor
+[2024-09-19 21:42:33.0647411 | INF]     Found processor Executable: Bulk_extractor/bulk_extractor.exe, Cmd line: -o %destinationDirectory% -R %sourceDirectory%, Export: txt, Append: False!
+[2024-09-19 21:42:33.0647411 | INF]   Module DeepblueCLI: Found 1 processor
+[2024-09-19 21:42:33.0647411 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "& '%kapedirectory%\Modules\bin\Process-Deepbluecli.ps1' -scriptLocation %kapedirectory%\Modules\bin\DeepBlueCLI -output '%destinationDirectory%' -source '%sourceDirectory%'", Export: txt, Append: False!
+[2024-09-19 21:42:33.0647411 | INF]   Module PowerShell_ConvertPSHistoryTo-CSV: Found 1 processor
+[2024-09-19 21:42:33.0647411 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: & '%kapeDirectory%\Modules\bin\ConvertPSHistoryTo-CSV.ps1' -InputDir '%sourceDirectory%' -Destination %destinationDirectory%, Export: CSV, Append: False!
+[2024-09-19 21:42:33.0647411 | INF]   Module PowerShell_Get-InjectedThread: Found 1 processor
+[2024-09-19 21:42:33.0647411 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -ep bypass -Command "Import-Module '%kapedirectory%\Modules\bin\Get-InjectedThread.ps1' -Force; Get-InjectedThread | ConvertTo-Json  | Out-File -FilePath '%destinationDirectory%\Get-InjectedThread.json'", Export: json, Append: False!
+[2024-09-19 21:42:33.0647411 | INF]   Module WMI-Parser: Found 1 processor
+[2024-09-19 21:42:33.0647411 | INF]     Found processor Executable: wmi-parser\wmi-parser.exe, Cmd line: -i %sourceFile% -o %destinationDirectory%, Export: , Append: False!
+[2024-09-19 21:42:33.0747411 | INF]   Module SysInternals_Autoruns: Found 1 processor
+[2024-09-19 21:42:33.0747411 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "& '%kapedirectory%\Modules\bin\autorunsc.exe' -a * -s -c -accepteula -nobanner -h * | Set-Content -Encoding UTF8 -Path '%destinationDirectory%\Autoruns.csv'", Export: csv, Append: False!
+[2024-09-19 21:42:33.0747411 | INF]   Module TZWorks_cafae64_Persistence: Found 1 processor
+[2024-09-19 21:42:33.0747411 | INF]     Found processor Executable: cafae64.exe, Cmd line: -hive %sourceFile% -persistence -csv -dateformat dd-mm-yyyy -pair_datetime -no_whitespace, Export: csv, Append: True!
+[2024-09-19 21:42:33.0747411 | INF]   Module TZWorks_cafae64_Runkeys: Found 1 processor
+[2024-09-19 21:42:33.0747411 | INF]     Found processor Executable: cafae64.exe, Cmd line: -hive %sourceFile% -runkeys -csv -dateformat dd-mm-yyyy -pair_datetime -no_whitespace, Export: csv, Append: False!
+[2024-09-19 21:42:33.0747411 | INF]   Module bstrings: Found 11 processors
+[2024-09-19 21:42:33.0747411 | INF]   Module bstrings_Bitlocker: Found 1 processor
+[2024-09-19 21:42:33.0747411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr bitlocker, Export: txt, Append: False!
+[2024-09-19 21:42:33.0847411 | INF]   Module bstrings_CreditCards: Found 1 processor
+[2024-09-19 21:42:33.0847411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr cc, Export: txt, Append: False!
+[2024-09-19 21:42:33.0847411 | INF]   Module bstrings_Email: Found 1 processor
+[2024-09-19 21:42:33.0847411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr email, Export: txt, Append: False!
+[2024-09-19 21:42:33.0847411 | INF]   Module bstrings_IPv4: Found 1 processor
+[2024-09-19 21:42:33.0847411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr ipv4 --ro, Export: txt, Append: False!
+[2024-09-19 21:42:33.0847411 | INF]   Module bstrings_MACAddresses: Found 1 processor
+[2024-09-19 21:42:33.0847411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr mac, Export: txt, Append: False!
+[2024-09-19 21:42:33.0847411 | INF]   Module bstrings_SSN: Found 1 processor
+[2024-09-19 21:42:33.0847411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr ssn, Export: txt, Append: False!
+[2024-09-19 21:42:33.0847411 | INF]   Module bstrings_UNC: Found 1 processor
+[2024-09-19 21:42:33.0947411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr unc, Export: txt, Append: False!
+[2024-09-19 21:42:33.0947411 | INF]   Module bstrings_URLs: Found 1 processor
+[2024-09-19 21:42:33.0947411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr url3986, Export: txt, Append: False!
+[2024-09-19 21:42:33.0947411 | INF]   Module bstrings_USPhone: Found 1 processor
+[2024-09-19 21:42:33.0947411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr usPhone, Export: txt, Append: False!
+[2024-09-19 21:42:33.0947411 | INF]   Module bstrings_WinPath: Found 1 processor
+[2024-09-19 21:42:33.0947411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr win_path, Export: txt, Append: False!
+[2024-09-19 21:42:33.0947411 | INF]   Module bstrings_ZipCodes: Found 1 processor
+[2024-09-19 21:42:33.0947411 | INF]     Found processor Executable: bstrings.exe, Cmd line: -d %sourceDirectory% -o '%destinationDirectory%' --lr zip, Export: txt, Append: False!
+[2024-09-19 21:42:33.0947411 | INF]   Module NetworkActivity: Found 14 processors
+[2024-09-19 21:42:33.1047411 | INF]   Module PowerShell_SMBMapping: Found 2 processors
+[2024-09-19 21:42:33.1047411 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "Get-SMBMapping | Select LocalPath, RemotePath, Status, RequireIntegrity, RequirePrivacy, UseWriteThrough | Export-Csv -NoTypeInformation -Encoding UTF8 -Path '%destinationDirectory%\SMB Mapping.csv' ", Export: csv, Append: False!
+[2024-09-19 21:42:33.1047411 | INF]   Module PowerShell_SMBOpenFile: Found 2 processors
+[2024-09-19 21:42:33.1047411 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "Get-SMBOpenFile | Select FileId, SessionId, Path, ShareRelativePath, ClientComputerName, ClientUsername | Export-Csv -NoTypeInformation -Encoding UTF8 -Path '%destinationDirectory%\SMB Open Files.csv' ", Export: csv, Append: False!
+[2024-09-19 21:42:33.1047411 | INF]   Module PowerShell_SMBSession: Found 2 processors
+[2024-09-19 21:42:33.1047411 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "Get-SMBSession | Select SessionId, ClientComputerName, ClientUserName, NumOpens  | Export-Csv -NoTypeInformation -Encoding UTF8 -Path '%destinationDirectory%\SMB Session.csv' ", Export: csv, Append: False!
+[2024-09-19 21:42:33.1147412 | INF]   Module PowerShell_NetNeighbor: Found 2 processors
+[2024-09-19 21:42:33.1147412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "Get-NetNeighbor | ?{$_.AddressFamily -eq 'IPv4'} | Select InterfaceAlias,IPAddress,LinkLayerAddress,State | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '%destinationDirectory%\ARP Table.csv' ", Export: csv, Append: False!
+[2024-09-19 21:42:33.1147412 | INF]   Module PowerShell_TCPConnections: Found 2 processors
+[2024-09-19 21:42:33.1147412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "$connections = @(); if($PSVersionTable.PSVersion.Major -lt 5){ Get-NetTCPConnection | % { $connections += New-Object psobject -Property ([ordered]@{ 'State'=$_.State; 'DNSCache'=(Get-DnsClientCache -Data $_.RemoteAddress -ea 0).Entry; 'RemoteAddress'=$_.RemoteAddress; 'RemotePort'=$_.RemotePort }) } } else{ Get-NetTCPConnection | % { $connections += New-Object psobject -Property ([ordered]@{ 'State'=$_.State; 'DNSCache'=(Get-DnsClientCache -Data $_.RemoteAddress -ea 0).Entry; 'UserName'=(gps -Id $_.OwningProcess -IncludeUserName).UserName; 'Process Name'=(gps -Id $_.OwningProcess).Name; 'Process Path'=(gps -Id $_.OwningProcess).Path; 'OwningProcess'=$_.OwningProcess; 'LocalAddress'=$_.LocalAddress; 'LocalPort'=$_.RemotePort; 'RemoteAddress'=$_.RemoteAddress; 'RemotePort'=$_.LocalPort }) } }; $connections | Export-Csv -NoTypeInformation -Path '%destinationDirectory%\TCPConnections.csv'", Export: csv, Append: False!
+[2024-09-19 21:42:33.1147412 | INF]   Module PowerShell_NetworkAdapters: Found 2 processors
+[2024-09-19 21:42:33.1147412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "Get-NetAdapter | Select Name, Status, MacAddress, PhysicalMediaType, DriverName, DriverInformation, DriverVersion, DriverDescription, SystemName, PnPDeviceID | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '%destinationDirectory%\Network Adapters.csv'", Export: csv, Append: False!
+[2024-09-19 21:42:33.1247412 | INF]   Module PowerShell_NetworkIPAddresses: Found 2 processors
+[2024-09-19 21:42:33.1247412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "Get-NetIPAddress | Select IPAddress,InterfaceAlias,AddressFamily,Type,PrefixLength,PrefixOrigin,SuffixOrigin,AddressState | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '%destinationDirectory%\Network IP Addresses.csv'", Export: csv, Append: False!
+[2024-09-19 21:42:33.1247412 | INF]   Module PowerShell_NetworkIPConfiguration: Found 2 processors
+[2024-09-19 21:42:33.1247412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "Get-NetIPConfiguration | Select-Object InterfaceAlias,InterfaceIndex,InterfaceDescription,@{name='NetProfile';expression={$_.NetProfile.Name}},@{name='IPv4Address';expression={$_.IPv4Address -join ','}},@{name='IPv4DefaultGateway';expression={$_.IPv4DefaultGateway -join ','}},@{name='DNSServer';expression={$_.DNSServer -join ','}} | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '%destinationDirectory%\Network IP Configuration.csv'"
+, Export: csv, Append: False!
+[2024-09-19 21:42:33.1247412 | INF]   Module PowerShell_DnsClientCache: Found 2 processors
+[2024-09-19 21:42:33.1247412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "Get-DnsClientCache | Select Entry,Name,Type,Status,Section,TimeToLive,DataLength,Data | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '%destinationDirectory%\DNS Client Cache.csv'", Export: csv, Append: False!
+[2024-09-19 21:42:33.1247412 | INF]   Module Windows_nbtstat_NetBIOSCache: Found 1 processor
+[2024-09-19 21:42:33.1247412 | INF]     Found processor Executable: C:\Windows\System32\nbtstat.exe, Cmd line: -c, Export: txt, Append: False!
+[2024-09-19 21:42:33.1347412 | INF]   Module Windows_nbtstat_NetBIOSSessions: Found 1 processor
+[2024-09-19 21:42:33.1347412 | INF]     Found processor Executable: C:\Windows\System32\nbtstat.exe, Cmd line: -s, Export: txt, Append: False!
+[2024-09-19 21:42:33.1347412 | INF]   Module Powershell_Wireless_Network_Connections: Found 2 processors
+[2024-09-19 21:42:33.1347412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "(netsh wlan show profiles) | Select-String '\:(.+)$' | ForEach-Object {
+            $name=$_.Matches.Groups[1].Value.Trim();
+            $profileDetails=(netsh wlan show profile name=$name key=clear);
+            $password=($profileDetails | Select-String 'Key Content\W+\:(.+)$').Matches.Groups[1].Value.Trim();
+            [PSCustomObject]@{ SSID=$name; PASSWORD=$password }
+        } | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '%destinationDirectory%\Wi-Fi Profiles.csv'"
+, Export: csv, Append: False!
+[2024-09-19 21:42:33.1347412 | INF]   Module PowerShell_NamedPipes: Found 2 processors
+[2024-09-19 21:42:33.1347412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "Get-ChildItem -Path '\\.\pipe\' |  Sort Length | Select FullName, Length, IsReadOnly, Exists, CreationTime, LastAccessTime | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '%destinationDirectory%\Named Pipes.csv'", Export: csv, Append: False!
+[2024-09-19 21:42:33.1347412 | INF]   Module PowerShell_NetRoute: Found 2 processors
+[2024-09-19 21:42:33.1347412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "Get-NetRoute | Select-Object DestinationPrefix, NextHop, InterfaceAlias, RouteMetric, Protocol, InterfaceIndex, AddressFamily | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '%destinationDirectory%\Network Routing Table.csv'"
+, Export: csv, Append: False!
+[2024-09-19 21:42:33.1447412 | ERR]   Module Persistence with Id {internalModule.Id} already processed. Skipping!
+[2024-09-19 21:42:33.1447412 | INF]   Module RECmd_InstalledSoftware: Found 1 processor
+[2024-09-19 21:42:33.1447412 | INF]     Found processor Executable: RECmd\RECmd.exe, Cmd line: -d %sourceDirectory% --bn BatchExamples\InstalledSoftware.reb --nl false --csv %destinationDirectory%, Export: csv, Append: False!
+[2024-09-19 21:42:33.1447412 | INF]   Module PowerShell_AccessibilityFeatures: Found 2 processors
+[2024-09-19 21:42:33.1447412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "$features = @(\"sethc.exe\", \"utilman.exe\", \"AtBroker.exe\", \"Narrator.exe\", \"Magnify.exe\", \"DisplaySwitch.exe\", \"osk.exe\"); $results = @(); foreach ($feature in $features) { $regPath = \"HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\$feature\"; $result = @{FeatureName = $feature; Debugger = $null; IsValid = $null}; if (Test-Path -Path \"$regPath\Debugger\") { $result.Debugger = Get-ItemPropertyValue -Path $regPath -Name Debugger } else { $result.Debugger = \"No Debugger\" }; $filePath = \"C:\Windows\System32\$feature\"; $sfcOutput = sfc /VERIFYFILE=$filePath; $sfcOutput = $sfcOutput[5].Split(\"`0\") -join \"\"; if ($sfcOutput -like \"Windows Resource Protection did not find any integrity violations.\") { $result.IsValid = \"Valid\" } elseif ($sfcOutput -match \"Windows Resource Protection could not perform the requested operation\") { $result.IsValid = \"Error: Could not perform operation\" } else { $result.IsValid = \"File not found or invalid\" }; $results += $result }; $customResults = $results | ForEach-Object {[PSCustomObject]@{FeatureName = $_.FeatureName; Debugger = $_.Debugger; IsValid = $_.IsValid}}; $customResults | Export-Csv -NoTypeInformation -Encoding UTF8 -Path \"%destinationDirectory%\AccessibilityFeaturesCheck.csv\" "
+, Export: csv, Append: False!
+[2024-09-19 21:42:33.1547412 | INF]   Module PowerShell_WMIProviders: Found 2 processors
+[2024-09-19 21:42:33.1547412 | INF]     Found processor Executable: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe, Cmd line: -Command "New-Item -ItemType Directory -Path '%destinationDirectory%\WMI Providers' | Out-Null; foreach ($NameSpace in 'root\subscription','root\default') { Get-CimInstance -Namespace $NameSpace -Query 'select * from __EventConsumer' | Select @{name='CreatorSID';expression={$_.CreatorSID -join ','}}, Name, SourceName, @{name='InsertionStringTemplates';expression={$_.InsertionStringTemplates -join ','}} | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path '%destinationDirectory%\WMI Providers\WMI Event Consumers.csv'; Get-CimInstance -Namespace $NameSpace -Query 'select * from __EventFilter' | Select @{name='CreatorSID';expression={$_.CreatorSID -join ','}}, EventNamespace, Name, Query, QueryLanguage | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path '%destinationDirectory%\WMI Providers\WMI Event Filters.csv'; Get-CimInstance -Namespace $NameSpace -Query 'select * from __FilterToConsumerBinding' | Select @{name='CreatorSID';expression={$_.CreatorSID -join ','}}, Consumer, Filter | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path '%destinationDirectory%\WMI Providers\WMI Filter Consumer Binders.csv' }", Export: csv, Append: False!
+[2024-09-19 21:42:33.1547412 | INF]   Module Windows_schtasks: Found 2 processors
+[2024-09-19 21:42:33.1547412 | INF]     Found processor Executable: C:\Windows\System32\schtasks.exe, Cmd line: /Query /V /FO CSV, Export: csv, Append: False!
+[2024-09-19 21:42:33.1547412 | INF] Discovered 39 processors to run
+[2024-09-19 21:42:33.1547412 | INF] Executing modules with file masks...
+[2024-09-19 21:42:33.1547412 | WRN]   ** Cannot find executable db2efu.exe in directory C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\Everything_ParseEFU or C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin. Aborting execution and skipping any further modules using this executable
+[2024-09-19 21:42:33.1647412 | WRN]   ** Cannot find executable wmi-parser\wmi-parser.exe in directory C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\WMI-Parser or C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin. Aborting execution and skipping any further modules using this executable
+[2024-09-19 21:42:33.1647412 | WRN]   ** Cannot find executable cafae64.exe in directory C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\TZWorks_cafae64_Persistence or C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin. Aborting execution and skipping any further modules using this executable
+[2024-09-19 21:42:33.1647412 | WRN]   ** Cannot find executable cafae64.exe in directory C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\TZWorks_cafae64_Runkeys or C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin. Aborting execution and skipping any further modules using this executable
+[2024-09-19 21:42:33.1647412 | INF] Executing remaining modules...
+[2024-09-19 21:42:33.1647412 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "& 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdResponse\CrowdResponse.exe' -i C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdResponse\config.txt -o C:\Users\felamos\Desktop\Study\Outputs\Module\LiveResponse\CrowdResponse.xml;&'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdResponse\CRConvert.exe' -v -c -f C:\Users\felamos\Desktop\Study\Outputs\Module\LiveResponse\CrowdResponse.xml -o C:\Users\felamos\Desktop\Study\Outputs\Module\LiveResponse;Remove-Item 'C:\Users\felamos\Desktop\Study\Outputs\Module\LiveResponse\CrowdResponse.xml'"
+[2024-09-19 21:42:33.5387476 | ERR]     The term 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdResponse\Cr
+[2024-09-19 21:42:33.5387476 | ERR]     owdResponse.exe' is not recognized as the name of a cmdlet, function, script fi
+[2024-09-19 21:42:33.5387476 | ERR]     le, or operable program. Check the spelling of the name, or if a path was inclu
+[2024-09-19 21:42:33.5387476 | ERR]     ded, verify that the path is correct and try again.
+[2024-09-19 21:42:33.5387476 | ERR]     At line:1 char:2
+[2024-09-19 21:42:33.5387476 | ERR]     + & <<<<  'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdResponse\C
+[2024-09-19 21:42:33.5387476 | ERR]     rowdResponse.exe' -i C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\Crowd
+[2024-09-19 21:42:33.5387476 | ERR]     Response\config.txt -o C:\Users\felamos\Desktop\Study\Outputs\Module\LiveRespon
+[2024-09-19 21:42:33.5387476 | ERR]     se\CrowdResponse.xml;&'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\Cro
+[2024-09-19 21:42:33.5487476 | ERR]     wdResponse\CRConvert.exe' -v -c -f C:\Users\felamos\Desktop\Study\Outputs\Modul
+[2024-09-19 21:42:33.5487476 | ERR]     e\LiveResponse\CrowdResponse.xml -o C:\Users\felamos\Desktop\Study\Outputs\Modu
+[2024-09-19 21:42:33.5487476 | ERR]     le\LiveResponse;Remove-Item 'C:\Users\felamos\Desktop\Study\Outputs\Module\Live
+[2024-09-19 21:42:33.5487476 | ERR]     Response\CrowdResponse.xml'
+[2024-09-19 21:42:33.5487476 | ERR]         + CategoryInfo          : ObjectNotFound: (C:\Users\felamo...owdResponse.e 
+[2024-09-19 21:42:33.5487476 | ERR]        xe:String) [], CommandNotFoundException
+[2024-09-19 21:42:33.5487476 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:33.5487476 | ERR]      
+[2024-09-19 21:42:33.5787476 | ERR]     The term 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdResponse\CR
+[2024-09-19 21:42:33.5787476 | ERR]     Convert.exe' is not recognized as the name of a cmdlet, function, script file, 
+[2024-09-19 21:42:33.5787476 | ERR]     or operable program. Check the spelling of the name, or if a path was included,
+[2024-09-19 21:42:33.5787476 | ERR]      verify that the path is correct and try again.
+[2024-09-19 21:42:33.5787476 | ERR]     At line:1 char:252
+[2024-09-19 21:42:33.5787476 | ERR]     + & 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdResponse\CrowdRe
+[2024-09-19 21:42:33.5787476 | ERR]     sponse.exe' -i C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdRespon
+[2024-09-19 21:42:33.5787476 | ERR]     se\config.txt -o C:\Users\felamos\Desktop\Study\Outputs\Module\LiveResponse\Cro
+[2024-09-19 21:42:33.5787476 | ERR]     wdResponse.xml;& <<<< 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\Cro
+[2024-09-19 21:42:33.5787476 | ERR]     wdResponse\CRConvert.exe' -v -c -f C:\Users\felamos\Desktop\Study\Outputs\Modul
+[2024-09-19 21:42:33.5787476 | ERR]     e\LiveResponse\CrowdResponse.xml -o C:\Users\felamos\Desktop\Study\Outputs\Modu
+[2024-09-19 21:42:33.5887476 | ERR]     le\LiveResponse;Remove-Item 'C:\Users\felamos\Desktop\Study\Outputs\Module\Live
+[2024-09-19 21:42:33.5887476 | ERR]     Response\CrowdResponse.xml'
+[2024-09-19 21:42:33.5887476 | ERR]         + CategoryInfo          : ObjectNotFound: (C:\Users\felamo...e\CRConvert.e 
+[2024-09-19 21:42:33.5887476 | ERR]        xe:String) [], CommandNotFoundException
+[2024-09-19 21:42:33.5887476 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:33.5887476 | ERR]      
+[2024-09-19 21:42:33.6187477 | ERR]     Remove-Item : Cannot find path 'C:\Users\felamos\Desktop\Study\Outputs\Module\L
+[2024-09-19 21:42:33.6287477 | ERR]     iveResponse\CrowdResponse.xml' because it does not exist.
+[2024-09-19 21:42:33.6287477 | ERR]     At line:1 char:494
+[2024-09-19 21:42:33.6287477 | ERR]     + & 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdResponse\CrowdRe
+[2024-09-19 21:42:33.6287477 | ERR]     sponse.exe' -i C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdRespon
+[2024-09-19 21:42:33.6287477 | ERR]     se\config.txt -o C:\Users\felamos\Desktop\Study\Outputs\Module\LiveResponse\Cro
+[2024-09-19 21:42:33.6287477 | ERR]     wdResponse.xml;&'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\CrowdResp
+[2024-09-19 21:42:33.6287477 | ERR]     onse\CRConvert.exe' -v -c -f C:\Users\felamos\Desktop\Study\Outputs\Module\Live
+[2024-09-19 21:42:33.6287477 | ERR]     Response\CrowdResponse.xml -o C:\Users\felamos\Desktop\Study\Outputs\Module\Liv
+[2024-09-19 21:42:33.6287477 | ERR]     eResponse;Remove-Item <<<<  'C:\Users\felamos\Desktop\Study\Outputs\Module\Live
+[2024-09-19 21:42:33.6287477 | ERR]     Response\CrowdResponse.xml'
+[2024-09-19 21:42:33.6287477 | ERR]         + CategoryInfo          : ObjectNotFound: (C:\Users\felamo...owdResponse.x 
+[2024-09-19 21:42:33.6287477 | ERR]        ml:String) [Remove-Item], ItemNotFoundException
+[2024-09-19 21:42:33.6387477 | ERR]         + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.Remov 
+[2024-09-19 21:42:33.6387477 | ERR]        eItemCommand
+[2024-09-19 21:42:33.6387477 | ERR]      
+[2024-09-19 21:42:33.6487477 | WRN]   ** Cannot find executable Bulk_extractor/bulk_extractor.exe in directory C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\Bulk_extractor or C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin. Aborting execution and skipping any further modules using this executable
+[2024-09-19 21:42:33.6487477 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "& 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\Process-Deepbluecli.ps1' -scriptLocation C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\DeepBlueCLI -output 'C:\Users\felamos\Desktop\Study\Outputs\Module\EventLogs' -source 'C:\'"
+[2024-09-19 21:42:33.9687482 | ERR]     The term 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\Process-Deepblue
+[2024-09-19 21:42:33.9687482 | ERR]     cli.ps1' is not recognized as the name of a cmdlet, function, script file, or o
+[2024-09-19 21:42:33.9687482 | ERR]     perable program. Check the spelling of the name, or if a path was included, ver
+[2024-09-19 21:42:33.9687482 | ERR]     ify that the path is correct and try again.
+[2024-09-19 21:42:33.9787482 | ERR]     At line:1 char:2
+[2024-09-19 21:42:33.9787482 | ERR]     + & <<<<  'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\Process-Deepblu
+[2024-09-19 21:42:33.9787482 | ERR]     ecli.ps1' -scriptLocation C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\
+[2024-09-19 21:42:33.9787482 | ERR]     DeepBlueCLI -output 'C:\Users\felamos\Desktop\Study\Outputs\Module\EventLogs' -
+[2024-09-19 21:42:33.9787482 | ERR]     source 'C:\'
+[2024-09-19 21:42:33.9787482 | ERR]         + CategoryInfo          : ObjectNotFound: (C:\Users\felamo...Deepbluecli.p 
+[2024-09-19 21:42:33.9787482 | ERR]        s1:String) [], CommandNotFoundException
+[2024-09-19 21:42:33.9787482 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:33.9787482 | ERR]      
+[2024-09-19 21:42:33.9987482 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: & 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\ConvertPSHistoryTo-CSV.ps1' -InputDir 'C:\' -Destination C:\Users\felamos\Desktop\Study\Outputs\Module\ProgramExecution
+[2024-09-19 21:42:34.3557508 | ERR]     The term 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\ConvertPSHistory
+[2024-09-19 21:42:34.3567508 | ERR]     To-CSV.ps1' is not recognized as the name of a cmdlet, function, script file, o
+[2024-09-19 21:42:34.3597510 | ERR]     r operable program. Check the spelling of the name, or if a path was included, 
+[2024-09-19 21:42:34.3607510 | ERR]     verify that the path is correct and try again.
+[2024-09-19 21:42:34.3607510 | ERR]     At line:1 char:2
+[2024-09-19 21:42:34.3617511 | ERR]     + & <<<<  'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\ConvertPSHistor
+[2024-09-19 21:42:34.3627512 | ERR]     yTo-CSV.ps1' -InputDir 'C:\' -Destination C:\Users\felamos\Desktop\Study\Output
+[2024-09-19 21:42:34.3627512 | ERR]     s\Module\ProgramExecution
+[2024-09-19 21:42:34.3627512 | ERR]         + CategoryInfo          : ObjectNotFound: (C:\Users\felamo...storyTo-CSV.p 
+[2024-09-19 21:42:34.3627512 | ERR]        s1:String) [], CommandNotFoundException
+[2024-09-19 21:42:34.3627512 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:34.3627512 | ERR]      
+[2024-09-19 21:42:34.3827512 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -ep bypass -Command "Import-Module 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\Get-InjectedThread.ps1' -Force; Get-InjectedThread | ConvertTo-Json  | Out-File -FilePath 'C:\Users\felamos\Desktop\Study\Outputs\Module\LiveResponse\Get-InjectedThread.json'"
+[2024-09-19 21:42:34.6947529 | ERR]     Import-Module : The specified module 'C:\Users\felamos\Desktop\Study\kape\KAPE\
+[2024-09-19 21:42:34.7047529 | ERR]     Modules\bin\Get-InjectedThread.ps1' was not loaded because no valid module file
+[2024-09-19 21:42:34.7047529 | ERR]      was found in any module directory.
+[2024-09-19 21:42:34.7047529 | ERR]     At line:1 char:14
+[2024-09-19 21:42:34.7047529 | ERR]     + Import-Module <<<<  'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\Get
+[2024-09-19 21:42:34.7047529 | ERR]     -InjectedThread.ps1' -Force; Get-InjectedThread | ConvertTo-Json  | Out-File -F
+[2024-09-19 21:42:34.7047529 | ERR]     ilePath 'C:\Users\felamos\Desktop\Study\Outputs\Module\LiveResponse\Get-Injecte
+[2024-09-19 21:42:34.7047529 | ERR]     dThread.json'
+[2024-09-19 21:42:34.7047529 | ERR]         + CategoryInfo          : ResourceUnavailable: (C:\Users\felamo...ectedThr 
+[2024-09-19 21:42:34.7147529 | ERR]        ead.ps1:String) [Import-Module], FileNotFoundException
+[2024-09-19 21:42:34.7147529 | ERR]         + FullyQualifiedErrorId : Modules_ModuleNotFound,Microsoft.PowerShell.Comm 
+[2024-09-19 21:42:34.7147529 | ERR]        ands.ImportModuleCommand
+[2024-09-19 21:42:34.7147529 | ERR]      
+[2024-09-19 21:42:34.7347529 | ERR]     The term 'Get-InjectedThread' is not recognized as the name of a cmdlet, functi
+[2024-09-19 21:42:34.7347529 | ERR]     on, script file, or operable program. Check the spelling of the name, or if a p
+[2024-09-19 21:42:34.7347529 | ERR]     ath was included, verify that the path is correct and try again.
+[2024-09-19 21:42:34.7347529 | ERR]     At line:1 char:119
+[2024-09-19 21:42:34.7347529 | ERR]     + Import-Module 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\Get-Injec
+[2024-09-19 21:42:34.7347529 | ERR]     tedThread.ps1' -Force; Get-InjectedThread <<<<  | ConvertTo-Json  | Out-File -F
+[2024-09-19 21:42:34.7347529 | ERR]     ilePath 'C:\Users\felamos\Desktop\Study\Outputs\Module\LiveResponse\Get-Injecte
+[2024-09-19 21:42:34.7447529 | ERR]     dThread.json'
+[2024-09-19 21:42:34.7447529 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-InjectedThread:String) [],  
+[2024-09-19 21:42:34.7447529 | ERR]        CommandNotFoundException
+[2024-09-19 21:42:34.7447529 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:34.7447529 | ERR]      
+[2024-09-19 21:42:34.7547529 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "& 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\autorunsc.exe' -a * -s -c -accepteula -nobanner -h * | Set-Content -Encoding UTF8 -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\Autoruns.csv'"
+[2024-09-19 21:42:35.0967652 | ERR]     The term 'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\autorunsc.exe' i
+[2024-09-19 21:42:35.0967652 | ERR]     s not recognized as the name of a cmdlet, function, script file, or operable pr
+[2024-09-19 21:42:35.0967652 | ERR]     ogram. Check the spelling of the name, or if a path was included, verify that t
+[2024-09-19 21:42:35.0967652 | ERR]     he path is correct and try again.
+[2024-09-19 21:42:35.0967652 | ERR]     At line:1 char:2
+[2024-09-19 21:42:35.0967652 | ERR]     + & <<<<  'C:\Users\felamos\Desktop\Study\kape\KAPE\Modules\bin\autorunsc.exe' 
+[2024-09-19 21:42:35.0967652 | ERR]     -a * -s -c -accepteula -nobanner -h * | Set-Content -Encoding UTF8 -Path 'C:\Us
+[2024-09-19 21:42:35.0967652 | ERR]     ers\felamos\Desktop\Study\Outputs\Module\Persistence\Autoruns.csv'
+[2024-09-19 21:42:35.0967652 | ERR]         + CategoryInfo          : ObjectNotFound: (C:\Users\felamo...n\autorunsc.e 
+[2024-09-19 21:42:35.0967652 | ERR]        xe:String) [], CommandNotFoundException
+[2024-09-19 21:42:35.0967652 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:35.0967652 | ERR]      
+[2024-09-19 21:42:35.1167653 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr bitlocker
+[2024-09-19 21:42:35.7667662 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr cc
+[2024-09-19 21:42:36.4067671 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr email
+[2024-09-19 21:42:37.0767680 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr ipv4 --ro
+[2024-09-19 21:42:37.7167689 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr mac
+[2024-09-19 21:42:38.3267698 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr ssn
+[2024-09-19 21:42:38.9567706 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr unc
+[2024-09-19 21:42:39.5867715 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr url3986
+[2024-09-19 21:42:40.1967724 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr usPhone
+[2024-09-19 21:42:40.7967732 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr win_path
+[2024-09-19 21:42:41.4067741 | INF]   Running bstrings.exe: -d C:\ -o 'C:\Users\felamos\Desktop\Study\Outputs\Module\KeywordSearches' --lr zip
+[2024-09-19 21:42:42.0167749 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "Get-SMBMapping | Select LocalPath, RemotePath, Status, RequireIntegrity, RequirePrivacy, UseWriteThrough | Export-Csv -NoTypeInformation -Encoding UTF8 -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\SMB Mapping.csv' "
+[2024-09-19 21:42:42.3287766 | ERR]     The term 'Get-SMBMapping' is not recognized as the name of a cmdlet, function, 
+[2024-09-19 21:42:42.3387766 | ERR]     script file, or operable program. Check the spelling of the name, or if a path 
+[2024-09-19 21:42:42.3387766 | ERR]     was included, verify that the path is correct and try again.
+[2024-09-19 21:42:42.3387766 | ERR]     At line:1 char:15
+[2024-09-19 21:42:42.3387766 | ERR]     + Get-SMBMapping <<<<  | Select LocalPath, RemotePath, Status, RequireIntegrity
+[2024-09-19 21:42:42.3387766 | ERR]     , RequirePrivacy, UseWriteThrough | Export-Csv -NoTypeInformation -Encoding UTF
+[2024-09-19 21:42:42.3387766 | ERR]     8 -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity\SMB Map
+[2024-09-19 21:42:42.3387766 | ERR]     ping.csv' 
+[2024-09-19 21:42:42.3387766 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-SMBMapping:String) [], Comm 
+[2024-09-19 21:42:42.3387766 | ERR]        andNotFoundException
+[2024-09-19 21:42:42.3387766 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:42.3387766 | ERR]      
+[2024-09-19 21:42:42.3587766 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "Get-SMBOpenFile | Select FileId, SessionId, Path, ShareRelativePath, ClientComputerName, ClientUsername | Export-Csv -NoTypeInformation -Encoding UTF8 -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\SMB Open Files.csv' "
+[2024-09-19 21:42:42.6687771 | ERR]     The term 'Get-SMBOpenFile' is not recognized as the name of a cmdlet, function,
+[2024-09-19 21:42:42.6687771 | ERR]      script file, or operable program. Check the spelling of the name, or if a path
+[2024-09-19 21:42:42.6687771 | ERR]      was included, verify that the path is correct and try again.
+[2024-09-19 21:42:42.6687771 | ERR]     At line:1 char:16
+[2024-09-19 21:42:42.6687771 | ERR]     + Get-SMBOpenFile <<<<  | Select FileId, SessionId, Path, ShareRelativePath, Cl
+[2024-09-19 21:42:42.6687771 | ERR]     ientComputerName, ClientUsername | Export-Csv -NoTypeInformation -Encoding UTF8
+[2024-09-19 21:42:42.6687771 | ERR]      -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity\SMB Open
+[2024-09-19 21:42:42.6687771 | ERR]      Files.csv' 
+[2024-09-19 21:42:42.6687771 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-SMBOpenFile:String) [], Com 
+[2024-09-19 21:42:42.6687771 | ERR]        mandNotFoundException
+[2024-09-19 21:42:42.6687771 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:42.6787771 | ERR]      
+[2024-09-19 21:42:42.6887771 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "Get-SMBSession | Select SessionId, ClientComputerName, ClientUserName, NumOpens  | Export-Csv -NoTypeInformation -Encoding UTF8 -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\SMB Session.csv' "
+[2024-09-19 21:42:42.9887775 | ERR]     The term 'Get-SMBSession' is not recognized as the name of a cmdlet, function, 
+[2024-09-19 21:42:42.9887775 | ERR]     script file, or operable program. Check the spelling of the name, or if a path 
+[2024-09-19 21:42:42.9887775 | ERR]     was included, verify that the path is correct and try again.
+[2024-09-19 21:42:42.9887775 | ERR]     At line:1 char:15
+[2024-09-19 21:42:42.9887775 | ERR]     + Get-SMBSession <<<<  | Select SessionId, ClientComputerName, ClientUserName, 
+[2024-09-19 21:42:42.9887775 | ERR]     NumOpens  | Export-Csv -NoTypeInformation -Encoding UTF8 -Path 'C:\Users\felamo
+[2024-09-19 21:42:42.9987775 | ERR]     s\Desktop\Study\Outputs\Module\Network Activity\SMB Session.csv' 
+[2024-09-19 21:42:42.9987775 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-SMBSession:String) [], Comm 
+[2024-09-19 21:42:42.9987775 | ERR]        andNotFoundException
+[2024-09-19 21:42:42.9987775 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:42.9987775 | ERR]      
+[2024-09-19 21:42:43.0187776 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "Get-NetNeighbor | ?{$_.AddressFamily -eq 'IPv4'} | Select InterfaceAlias,IPAddress,LinkLayerAddress,State | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\ARP Table.csv' "
+[2024-09-19 21:42:43.3207792 | ERR]     The term 'Get-NetNeighbor' is not recognized as the name of a cmdlet, function,
+[2024-09-19 21:42:43.3207792 | ERR]      script file, or operable program. Check the spelling of the name, or if a path
+[2024-09-19 21:42:43.3207792 | ERR]      was included, verify that the path is correct and try again.
+[2024-09-19 21:42:43.3207792 | ERR]     At line:1 char:16
+[2024-09-19 21:42:43.3207792 | ERR]     + Get-NetNeighbor <<<<  | ?{$_.AddressFamily -eq 'IPv4'} | Select InterfaceAlia
+[2024-09-19 21:42:43.3207792 | ERR]     s,IPAddress,LinkLayerAddress,State | Export-Csv -Encoding UTF8 -NoTypeInformati
+[2024-09-19 21:42:43.3207792 | ERR]     on -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity\ARP Ta
+[2024-09-19 21:42:43.3207792 | ERR]     ble.csv' 
+[2024-09-19 21:42:43.3307792 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-NetNeighbor:String) [], Com 
+[2024-09-19 21:42:43.3307792 | ERR]        mandNotFoundException
+[2024-09-19 21:42:43.3307792 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:43.3307792 | ERR]      
+[2024-09-19 21:42:43.3407792 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "$connections = @(); if($PSVersionTable.PSVersion.Major -lt 5){ Get-NetTCPConnection | % { $connections += New-Object psobject -Property ([ordered]@{ 'State'=$_.State; 'DNSCache'=(Get-DnsClientCache -Data $_.RemoteAddress -ea 0).Entry; 'RemoteAddress'=$_.RemoteAddress; 'RemotePort'=$_.RemotePort }) } } else{ Get-NetTCPConnection | % { $connections += New-Object psobject -Property ([ordered]@{ 'State'=$_.State; 'DNSCache'=(Get-DnsClientCache -Data $_.RemoteAddress -ea 0).Entry; 'UserName'=(gps -Id $_.OwningProcess -IncludeUserName).UserName; 'Process Name'=(gps -Id $_.OwningProcess).Name; 'Process Path'=(gps -Id $_.OwningProcess).Path; 'OwningProcess'=$_.OwningProcess; 'LocalAddress'=$_.LocalAddress; 'LocalPort'=$_.RemotePort; 'RemoteAddress'=$_.RemoteAddress; 'RemotePort'=$_.LocalPort }) } }; $connections | Export-Csv -NoTypeInformation -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\TCPConnections.csv'"
+[2024-09-19 21:42:43.6907797 | ERR]     The term 'Get-NetTCPConnection' is not recognized as the name of a cmdlet, func
+[2024-09-19 21:42:43.6907797 | ERR]     tion, script file, or operable program. Check the spelling of the name, or if a
+[2024-09-19 21:42:43.6907797 | ERR]      path was included, verify that the path is correct and try again.
+[2024-09-19 21:42:43.6907797 | ERR]     At line:1 char:84
+[2024-09-19 21:42:43.6907797 | ERR]     + $connections = @(); if($PSVersionTable.PSVersion.Major -lt 5){ Get-NetTCPConn
+[2024-09-19 21:42:43.6907797 | ERR]     ection <<<<  | % { $connections += New-Object psobject -Property ([ordered]@{ '
+[2024-09-19 21:42:43.7007797 | ERR]     State'=$_.State; 'DNSCache'=(Get-DnsClientCache -Data $_.RemoteAddress -ea 0).E
+[2024-09-19 21:42:43.7007797 | ERR]     ntry; 'RemoteAddress'=$_.RemoteAddress; 'RemotePort'=$_.RemotePort }) } } else{
+[2024-09-19 21:42:43.7007797 | ERR]      Get-NetTCPConnection | % { $connections += New-Object psobject -Property ([ord
+[2024-09-19 21:42:43.7007797 | ERR]     ered]@{ 'State'=$_.State; 'DNSCache'=(Get-DnsClientCache -Data $_.RemoteAddress
+[2024-09-19 21:42:43.7007797 | ERR]      -ea 0).Entry; 'UserName'=(gps -Id $_.OwningProcess -IncludeUserName).UserName;
+[2024-09-19 21:42:43.7007797 | ERR]      'Process Name'=(gps -Id $_.OwningProcess).Name; 'Process Path'=(gps -Id $_.Own
+[2024-09-19 21:42:43.7007797 | ERR]     ingProcess).Path; 'OwningProcess'=$_.OwningProcess; 'LocalAddress'=$_.LocalAddr
+[2024-09-19 21:42:43.7007797 | ERR]     ess; 'LocalPort'=$_.RemotePort; 'RemoteAddress'=$_.RemoteAddress; 'RemotePort'=
+[2024-09-19 21:42:43.7007797 | ERR]     $_.LocalPort }) } }; $connections | Export-Csv -NoTypeInformation -Path 'C:\Use
+[2024-09-19 21:42:43.7107798 | ERR]     rs\felamos\Desktop\Study\Outputs\Module\Network Activity\TCPConnections.csv'
+[2024-09-19 21:42:43.7107798 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-NetTCPConnection:String) [] 
+[2024-09-19 21:42:43.7107798 | ERR]        , CommandNotFoundException
+[2024-09-19 21:42:43.7107798 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:43.7107798 | ERR]      
+[2024-09-19 21:42:43.7407798 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "Get-NetAdapter | Select Name, Status, MacAddress, PhysicalMediaType, DriverName, DriverInformation, DriverVersion, DriverDescription, SystemName, PnPDeviceID | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\Network Adapters.csv'"
+[2024-09-19 21:42:44.0507802 | ERR]     The term 'Get-NetAdapter' is not recognized as the name of a cmdlet, function, 
+[2024-09-19 21:42:44.0507802 | ERR]     script file, or operable program. Check the spelling of the name, or if a path 
+[2024-09-19 21:42:44.0507802 | ERR]     was included, verify that the path is correct and try again.
+[2024-09-19 21:42:44.0507802 | ERR]     At line:1 char:15
+[2024-09-19 21:42:44.0607803 | ERR]     + Get-NetAdapter <<<<  | Select Name, Status, MacAddress, PhysicalMediaType, Dr
+[2024-09-19 21:42:44.0607803 | ERR]     iverName, DriverInformation, DriverVersion, DriverDescription, SystemName, PnPD
+[2024-09-19 21:42:44.0607803 | ERR]     eviceID | Export-Csv -Encoding UTF8 -NoTypeInformation -Path 'C:\Users\felamos\
+[2024-09-19 21:42:44.0607803 | ERR]     Desktop\Study\Outputs\Module\Network Activity\Network Adapters.csv'
+[2024-09-19 21:42:44.0607803 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-NetAdapter:String) [], Comm 
+[2024-09-19 21:42:44.0607803 | ERR]        andNotFoundException
+[2024-09-19 21:42:44.0607803 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:44.0607803 | ERR]      
+[2024-09-19 21:42:44.0807803 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "Get-NetIPAddress | Select IPAddress,InterfaceAlias,AddressFamily,Type,PrefixLength,PrefixOrigin,SuffixOrigin,AddressState | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\Network IP Addresses.csv'"
+[2024-09-19 21:42:44.4007807 | ERR]     The term 'Get-NetIPAddress' is not recognized as the name of a cmdlet, function
+[2024-09-19 21:42:44.4007807 | ERR]     , script file, or operable program. Check the spelling of the name, or if a pat
+[2024-09-19 21:42:44.4007807 | ERR]     h was included, verify that the path is correct and try again.
+[2024-09-19 21:42:44.4007807 | ERR]     At line:1 char:17
+[2024-09-19 21:42:44.4007807 | ERR]     + Get-NetIPAddress <<<<  | Select IPAddress,InterfaceAlias,AddressFamily,Type,P
+[2024-09-19 21:42:44.4007807 | ERR]     refixLength,PrefixOrigin,SuffixOrigin,AddressState | Export-Csv -Encoding UTF8 
+[2024-09-19 21:42:44.4007807 | ERR]     -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Network
+[2024-09-19 21:42:44.4107807 | ERR]      Activity\Network IP Addresses.csv'
+[2024-09-19 21:42:44.4107807 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-NetIPAddress:String) [], Co 
+[2024-09-19 21:42:44.4107807 | ERR]        mmandNotFoundException
+[2024-09-19 21:42:44.4107807 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:44.4107807 | ERR]      
+[2024-09-19 21:42:44.4207808 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "Get-NetIPConfiguration | Select-Object InterfaceAlias,InterfaceIndex,InterfaceDescription,@{name='NetProfile';expression={$_.NetProfile.Name}},@{name='IPv4Address';expression={$_.IPv4Address -join ','}},@{name='IPv4DefaultGateway';expression={$_.IPv4DefaultGateway -join ','}},@{name='DNSServer';expression={$_.DNSServer -join ','}} | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\Network IP Configuration.csv'"
+
+[2024-09-19 21:42:44.7507812 | ERR]     The term 'Get-NetIPConfiguration' is not recognized as the name of a cmdlet, fu
+[2024-09-19 21:42:44.7507812 | ERR]     nction, script file, or operable program. Check the spelling of the name, or if
+[2024-09-19 21:42:44.7507812 | ERR]      a path was included, verify that the path is correct and try again.
+[2024-09-19 21:42:44.7507812 | ERR]     At line:1 char:23
+[2024-09-19 21:42:44.7507812 | ERR]     + Get-NetIPConfiguration <<<<  | Select-Object InterfaceAlias,InterfaceIndex,In
+[2024-09-19 21:42:44.7507812 | ERR]     terfaceDescription,@{name='NetProfile';expression={$_.NetProfile.Name}},@{name=
+[2024-09-19 21:42:44.7607812 | ERR]     'IPv4Address';expression={$_.IPv4Address -join ','}},@{name='IPv4DefaultGateway
+[2024-09-19 21:42:44.7607812 | ERR]     ';expression={$_.IPv4DefaultGateway -join ','}},@{name='DNSServer';expression={
+[2024-09-19 21:42:44.7607812 | ERR]     $_.DNSServer -join ','}} | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '
+[2024-09-19 21:42:44.7707812 | ERR]     C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity\Network IP Confi
+[2024-09-19 21:42:44.7707812 | ERR]     guration.csv'
+[2024-09-19 21:42:44.7707812 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-NetIPConfiguration:String)  
+[2024-09-19 21:42:44.7707812 | ERR]        [], CommandNotFoundException
+[2024-09-19 21:42:44.7707812 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:44.7707812 | ERR]      
+[2024-09-19 21:42:44.7707812 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "Get-DnsClientCache | Select Entry,Name,Type,Status,Section,TimeToLive,DataLength,Data | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\DNS Client Cache.csv'"
+[2024-09-19 21:42:45.0807817 | ERR]     The term 'Get-DnsClientCache' is not recognized as the name of a cmdlet, functi
+[2024-09-19 21:42:45.0907817 | ERR]     on, script file, or operable program. Check the spelling of the name, or if a p
+[2024-09-19 21:42:45.0907817 | ERR]     ath was included, verify that the path is correct and try again.
+[2024-09-19 21:42:45.0907817 | ERR]     At line:1 char:19
+[2024-09-19 21:42:45.0907817 | ERR]     + Get-DnsClientCache <<<<  | Select Entry,Name,Type,Status,Section,TimeToLive,D
+[2024-09-19 21:42:45.0907817 | ERR]     ataLength,Data | Export-Csv -Encoding UTF8 -NoTypeInformation -Path 'C:\Users\f
+[2024-09-19 21:42:45.0907817 | ERR]     elamos\Desktop\Study\Outputs\Module\Network Activity\DNS Client Cache.csv'
+[2024-09-19 21:42:45.0907817 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-DnsClientCache:String) [],  
+[2024-09-19 21:42:45.0907817 | ERR]        CommandNotFoundException
+[2024-09-19 21:42:45.0907817 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:45.0907817 | ERR]      
+[2024-09-19 21:42:45.1107817 | INF]   Running C:\Windows\System32\nbtstat.exe: -c
+[2024-09-19 21:42:45.1207817 | INF]   Running C:\Windows\System32\nbtstat.exe: -s
+[2024-09-19 21:42:45.1307817 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "(netsh wlan show profiles) | Select-String '\:(.+)$' | ForEach-Object {
+            $name=$_.Matches.Groups[1].Value.Trim();
+            $profileDetails=(netsh wlan show profile name=$name key=clear);
+            $password=($profileDetails | Select-String 'Key Content\W+\:(.+)$').Matches.Groups[1].Value.Trim();
+            [PSCustomObject]@{ SSID=$name; PASSWORD=$password }
+        } | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\Wi-Fi Profiles.csv'"
+
+[2024-09-19 21:42:45.5527836 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "Get-ChildItem -Path '\\.\pipe\' |  Sort Length | Select FullName, Length, IsReadOnly, Exists, CreationTime, LastAccessTime | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\Named Pipes.csv'"
+[2024-09-19 21:42:45.9027841 | ERR]     Get-ChildItem : Cannot find path '\\.\pipe\' because it does not exist.
+[2024-09-19 21:42:45.9027841 | ERR]     At line:1 char:14
+[2024-09-19 21:42:45.9027841 | ERR]     + Get-ChildItem <<<<  -Path '\\.\pipe\' |  Sort Length | Select FullName, Lengt
+[2024-09-19 21:42:45.9027841 | ERR]     h, IsReadOnly, Exists, CreationTime, LastAccessTime | Export-Csv -Encoding UTF8
+[2024-09-19 21:42:45.9027841 | ERR]      -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Networ
+[2024-09-19 21:42:45.9127841 | ERR]     k Activity\Named Pipes.csv'
+[2024-09-19 21:42:45.9127841 | ERR]         + CategoryInfo          : ObjectNotFound: (\\.\pipe\:String) [Get-ChildIte 
+[2024-09-19 21:42:45.9127841 | ERR]        m], ItemNotFoundException
+[2024-09-19 21:42:45.9127841 | ERR]         + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetCh 
+[2024-09-19 21:42:45.9127841 | ERR]        ildItemCommand
+[2024-09-19 21:42:45.9127841 | ERR]      
+[2024-09-19 21:42:45.9327841 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "Get-NetRoute | Select-Object DestinationPrefix, NextHop, InterfaceAlias, RouteMetric, Protocol, InterfaceIndex, AddressFamily | Export-Csv -Encoding UTF8 -NoTypeInformation -Path '"C:\Users\felamos\Desktop\Study\Outputs\Module\Network Activity"\Network Routing Table.csv'"
+
+[2024-09-19 21:42:46.2527845 | ERR]     The term 'Get-NetRoute' is not recognized as the name of a cmdlet, function, sc
+[2024-09-19 21:42:46.2527845 | ERR]     ript file, or operable program. Check the spelling of the name, or if a path wa
+[2024-09-19 21:42:46.2627846 | ERR]     s included, verify that the path is correct and try again.
+[2024-09-19 21:42:46.2627846 | ERR]     At line:1 char:13
+[2024-09-19 21:42:46.2627846 | ERR]     + Get-NetRoute <<<<  | Select-Object DestinationPrefix, NextHop, InterfaceAlias
+[2024-09-19 21:42:46.2627846 | ERR]     , RouteMetric, Protocol, InterfaceIndex, AddressFamily | Export-Csv -Encoding U
+[2024-09-19 21:42:46.2627846 | ERR]     TF8 -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Net
+[2024-09-19 21:42:46.2627846 | ERR]     work Activity\Network Routing Table.csv'
+[2024-09-19 21:42:46.2627846 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-NetRoute:String) [], Comman 
+[2024-09-19 21:42:46.2627846 | ERR]        dNotFoundException
+[2024-09-19 21:42:46.2627846 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:42:46.2627846 | ERR]      
+[2024-09-19 21:42:46.2827846 | INF]   Running RECmd\RECmd.exe: -d C:\ --bn BatchExamples\InstalledSoftware.reb --nl false --csv C:\Users\felamos\Desktop\Study\Outputs\Module\Registry
+[2024-09-19 21:43:20.7238535 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "$features = @(\"sethc.exe\", \"utilman.exe\", \"AtBroker.exe\", \"Narrator.exe\", \"Magnify.exe\", \"DisplaySwitch.exe\", \"osk.exe\"); $results = @(); foreach ($feature in $features) { $regPath = \"HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\$feature\"; $result = @{FeatureName = $feature; Debugger = $null; IsValid = $null}; if (Test-Path -Path \"$regPath\Debugger\") { $result.Debugger = Get-ItemPropertyValue -Path $regPath -Name Debugger } else { $result.Debugger = \"No Debugger\" }; $filePath = \"C:\Windows\System32\$feature\"; $sfcOutput = sfc /VERIFYFILE=$filePath; $sfcOutput = $sfcOutput[5].Split(\"`0\") -join \"\"; if ($sfcOutput -like \"Windows Resource Protection did not find any integrity violations.\") { $result.IsValid = \"Valid\" } elseif ($sfcOutput -match \"Windows Resource Protection could not perform the requested operation\") { $result.IsValid = \"Error: Could not perform operation\" } else { $result.IsValid = \"File not found or invalid\" }; $results += $result }; $customResults = $results | ForEach-Object {[PSCustomObject]@{FeatureName = $_.FeatureName; Debugger = $_.Debugger; IsValid = $_.IsValid}}; $customResults | Export-Csv -NoTypeInformation -Encoding UTF8 -Path \"C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\AccessibilityFeaturesCheck.csv\" "
+
+[2024-09-19 21:43:21.4708644 | ERR]     You cannot call a method on a null-valued expression.
+[2024-09-19 21:43:21.4708644 | ERR]     At line:1 char:623
+[2024-09-19 21:43:21.4808644 | ERR]     + $features = @("sethc.exe", "utilman.exe", "AtBroker.exe", "Narrator.exe", "Ma
+[2024-09-19 21:43:21.4808644 | ERR]     gnify.exe", "DisplaySwitch.exe", "osk.exe"); $results = @(); foreach ($feature 
+[2024-09-19 21:43:21.4808644 | ERR]     in $features) { $regPath = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\
+[2024-09-19 21:43:21.4808644 | ERR]     Image File Execution Options\$feature"; $result = @{FeatureName = $feature; Deb
+[2024-09-19 21:43:21.4808644 | ERR]     ugger = $null; IsValid = $null}; if (Test-Path -Path "$regPath\Debugger") { $re
+[2024-09-19 21:43:21.4808644 | ERR]     sult.Debugger = Get-ItemPropertyValue -Path $regPath -Name Debugger } else { $r
+[2024-09-19 21:43:21.4808644 | ERR]     esult.Debugger = "No Debugger" }; $filePath = "C:\Windows\System32\$feature"; $
+[2024-09-19 21:43:21.4808644 | ERR]     sfcOutput = sfc /VERIFYFILE=$filePath; $sfcOutput = $sfcOutput[5].Split <<<< ("
+[2024-09-19 21:43:21.4808644 | ERR]     `0") -join ""; if ($sfcOutput -like "Windows Resource Protection did not find a
+[2024-09-19 21:43:21.4808644 | ERR]     ny integrity violations.") { $result.IsValid = "Valid" } elseif ($sfcOutput -ma
+[2024-09-19 21:43:21.4808644 | ERR]     tch "Windows Resource Protection could not perform the requested operation") { 
+[2024-09-19 21:43:21.4808644 | ERR]     $result.IsValid = "Error: Could not perform operation" } else { $result.IsValid
+[2024-09-19 21:43:21.4808644 | ERR]      = "File not found or invalid" }; $results += $result }; $customResults = $resu
+[2024-09-19 21:43:21.4808644 | ERR]     lts | ForEach-Object {[PSCustomObject]@{FeatureName = $_.FeatureName; Debugger 
+[2024-09-19 21:43:21.4908645 | ERR]     = $_.Debugger; IsValid = $_.IsValid}}; $customResults | Export-Csv -NoTypeInfor
+[2024-09-19 21:43:21.4908645 | ERR]     mation -Encoding UTF8 -Path "C:\Users\felamos\Desktop\Study\Outputs\Module\Pers
+[2024-09-19 21:43:21.4908645 | ERR]     istence\AccessibilityFeaturesCheck.csv" 
+[2024-09-19 21:43:21.4908645 | ERR]         + CategoryInfo          : InvalidOperation: (Split:String) [], RuntimeExce 
+[2024-09-19 21:43:21.4908645 | ERR]        ption
+[2024-09-19 21:43:21.4908645 | ERR]         + FullyQualifiedErrorId : InvokeMethodOnNull
+[2024-09-19 21:43:21.4908645 | ERR]      
+[2024-09-19 21:43:21.6108646 | ERR]     You cannot call a method on a null-valued expression.
+[2024-09-19 21:43:21.6108646 | ERR]     At line:1 char:623
+[2024-09-19 21:43:21.6108646 | ERR]     + $features = @("sethc.exe", "utilman.exe", "AtBroker.exe", "Narrator.exe", "Ma
+[2024-09-19 21:43:21.6108646 | ERR]     gnify.exe", "DisplaySwitch.exe", "osk.exe"); $results = @(); foreach ($feature 
+[2024-09-19 21:43:21.6108646 | ERR]     in $features) { $regPath = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\
+[2024-09-19 21:43:21.6108646 | ERR]     Image File Execution Options\$feature"; $result = @{FeatureName = $feature; Deb
+[2024-09-19 21:43:21.6108646 | ERR]     ugger = $null; IsValid = $null}; if (Test-Path -Path "$regPath\Debugger") { $re
+[2024-09-19 21:43:21.6108646 | ERR]     sult.Debugger = Get-ItemPropertyValue -Path $regPath -Name Debugger } else { $r
+[2024-09-19 21:43:21.6108646 | ERR]     esult.Debugger = "No Debugger" }; $filePath = "C:\Windows\System32\$feature"; $
+[2024-09-19 21:43:21.6108646 | ERR]     sfcOutput = sfc /VERIFYFILE=$filePath; $sfcOutput = $sfcOutput[5].Split <<<< ("
+[2024-09-19 21:43:21.6108646 | ERR]     `0") -join ""; if ($sfcOutput -like "Windows Resource Protection did not find a
+[2024-09-19 21:43:21.6108646 | ERR]     ny integrity violations.") { $result.IsValid = "Valid" } elseif ($sfcOutput -ma
+[2024-09-19 21:43:21.6108646 | ERR]     tch "Windows Resource Protection could not perform the requested operation") { 
+[2024-09-19 21:43:21.6208646 | ERR]     $result.IsValid = "Error: Could not perform operation" } else { $result.IsValid
+[2024-09-19 21:43:21.6208646 | ERR]      = "File not found or invalid" }; $results += $result }; $customResults = $resu
+[2024-09-19 21:43:21.6208646 | ERR]     lts | ForEach-Object {[PSCustomObject]@{FeatureName = $_.FeatureName; Debugger 
+[2024-09-19 21:43:21.6208646 | ERR]     = $_.Debugger; IsValid = $_.IsValid}}; $customResults | Export-Csv -NoTypeInfor
+[2024-09-19 21:43:21.6208646 | ERR]     mation -Encoding UTF8 -Path "C:\Users\felamos\Desktop\Study\Outputs\Module\Pers
+[2024-09-19 21:43:21.6208646 | ERR]     istence\AccessibilityFeaturesCheck.csv" 
+[2024-09-19 21:43:21.6208646 | ERR]         + CategoryInfo          : InvalidOperation: (Split:String) [], RuntimeExce 
+[2024-09-19 21:43:21.6208646 | ERR]        ption
+[2024-09-19 21:43:21.6208646 | ERR]         + FullyQualifiedErrorId : InvokeMethodOnNull
+[2024-09-19 21:43:21.6208646 | ERR]      
+[2024-09-19 21:43:21.7408648 | ERR]     You cannot call a method on a null-valued expression.
+[2024-09-19 21:43:21.7408648 | ERR]     At line:1 char:623
+[2024-09-19 21:43:21.7408648 | ERR]     + $features = @("sethc.exe", "utilman.exe", "AtBroker.exe", "Narrator.exe", "Ma
+[2024-09-19 21:43:21.7408648 | ERR]     gnify.exe", "DisplaySwitch.exe", "osk.exe"); $results = @(); foreach ($feature 
+[2024-09-19 21:43:21.7408648 | ERR]     in $features) { $regPath = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\
+[2024-09-19 21:43:21.7408648 | ERR]     Image File Execution Options\$feature"; $result = @{FeatureName = $feature; Deb
+[2024-09-19 21:43:21.7408648 | ERR]     ugger = $null; IsValid = $null}; if (Test-Path -Path "$regPath\Debugger") { $re
+[2024-09-19 21:43:21.7408648 | ERR]     sult.Debugger = Get-ItemPropertyValue -Path $regPath -Name Debugger } else { $r
+[2024-09-19 21:43:21.7408648 | ERR]     esult.Debugger = "No Debugger" }; $filePath = "C:\Windows\System32\$feature"; $
+[2024-09-19 21:43:21.7408648 | ERR]     sfcOutput = sfc /VERIFYFILE=$filePath; $sfcOutput = $sfcOutput[5].Split <<<< ("
+[2024-09-19 21:43:21.7408648 | ERR]     `0") -join ""; if ($sfcOutput -like "Windows Resource Protection did not find a
+[2024-09-19 21:43:21.7408648 | ERR]     ny integrity violations.") { $result.IsValid = "Valid" } elseif ($sfcOutput -ma
+[2024-09-19 21:43:21.7408648 | ERR]     tch "Windows Resource Protection could not perform the requested operation") { 
+[2024-09-19 21:43:21.7408648 | ERR]     $result.IsValid = "Error: Could not perform operation" } else { $result.IsValid
+[2024-09-19 21:43:21.7408648 | ERR]      = "File not found or invalid" }; $results += $result }; $customResults = $resu
+[2024-09-19 21:43:21.7408648 | ERR]     lts | ForEach-Object {[PSCustomObject]@{FeatureName = $_.FeatureName; Debugger 
+[2024-09-19 21:43:21.7508648 | ERR]     = $_.Debugger; IsValid = $_.IsValid}}; $customResults | Export-Csv -NoTypeInfor
+[2024-09-19 21:43:21.7508648 | ERR]     mation -Encoding UTF8 -Path "C:\Users\felamos\Desktop\Study\Outputs\Module\Pers
+[2024-09-19 21:43:21.7508648 | ERR]     istence\AccessibilityFeaturesCheck.csv" 
+[2024-09-19 21:43:21.7508648 | ERR]         + CategoryInfo          : InvalidOperation: (Split:String) [], RuntimeExce 
+[2024-09-19 21:43:21.7508648 | ERR]        ption
+[2024-09-19 21:43:21.7508648 | ERR]         + FullyQualifiedErrorId : InvokeMethodOnNull
+[2024-09-19 21:43:21.7508648 | ERR]      
+[2024-09-19 21:43:21.8708650 | ERR]     You cannot call a method on a null-valued expression.
+[2024-09-19 21:43:21.8808650 | ERR]     At line:1 char:623
+[2024-09-19 21:43:21.8808650 | ERR]     + $features = @("sethc.exe", "utilman.exe", "AtBroker.exe", "Narrator.exe", "Ma
+[2024-09-19 21:43:21.8808650 | ERR]     gnify.exe", "DisplaySwitch.exe", "osk.exe"); $results = @(); foreach ($feature 
+[2024-09-19 21:43:21.8808650 | ERR]     in $features) { $regPath = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\
+[2024-09-19 21:43:21.8808650 | ERR]     Image File Execution Options\$feature"; $result = @{FeatureName = $feature; Deb
+[2024-09-19 21:43:21.8808650 | ERR]     ugger = $null; IsValid = $null}; if (Test-Path -Path "$regPath\Debugger") { $re
+[2024-09-19 21:43:21.8808650 | ERR]     sult.Debugger = Get-ItemPropertyValue -Path $regPath -Name Debugger } else { $r
+[2024-09-19 21:43:21.8808650 | ERR]     esult.Debugger = "No Debugger" }; $filePath = "C:\Windows\System32\$feature"; $
+[2024-09-19 21:43:21.8808650 | ERR]     sfcOutput = sfc /VERIFYFILE=$filePath; $sfcOutput = $sfcOutput[5].Split <<<< ("
+[2024-09-19 21:43:21.8808650 | ERR]     `0") -join ""; if ($sfcOutput -like "Windows Resource Protection did not find a
+[2024-09-19 21:43:21.8808650 | ERR]     ny integrity violations.") { $result.IsValid = "Valid" } elseif ($sfcOutput -ma
+[2024-09-19 21:43:21.8808650 | ERR]     tch "Windows Resource Protection could not perform the requested operation") { 
+[2024-09-19 21:43:21.8808650 | ERR]     $result.IsValid = "Error: Could not perform operation" } else { $result.IsValid
+[2024-09-19 21:43:21.8808650 | ERR]      = "File not found or invalid" }; $results += $result }; $customResults = $resu
+[2024-09-19 21:43:21.8808650 | ERR]     lts | ForEach-Object {[PSCustomObject]@{FeatureName = $_.FeatureName; Debugger 
+[2024-09-19 21:43:21.8808650 | ERR]     = $_.Debugger; IsValid = $_.IsValid}}; $customResults | Export-Csv -NoTypeInfor
+[2024-09-19 21:43:21.8908650 | ERR]     mation -Encoding UTF8 -Path "C:\Users\felamos\Desktop\Study\Outputs\Module\Pers
+[2024-09-19 21:43:21.8908650 | ERR]     istence\AccessibilityFeaturesCheck.csv" 
+[2024-09-19 21:43:21.8908650 | ERR]         + CategoryInfo          : InvalidOperation: (Split:String) [], RuntimeExce 
+[2024-09-19 21:43:21.8908650 | ERR]        ption
+[2024-09-19 21:43:21.8908650 | ERR]         + FullyQualifiedErrorId : InvokeMethodOnNull
+[2024-09-19 21:43:21.8908650 | ERR]      
+[2024-09-19 21:43:22.0308652 | ERR]     You cannot call a method on a null-valued expression.
+[2024-09-19 21:43:22.0308652 | ERR]     At line:1 char:623
+[2024-09-19 21:43:22.0308652 | ERR]     + $features = @("sethc.exe", "utilman.exe", "AtBroker.exe", "Narrator.exe", "Ma
+[2024-09-19 21:43:22.0308652 | ERR]     gnify.exe", "DisplaySwitch.exe", "osk.exe"); $results = @(); foreach ($feature 
+[2024-09-19 21:43:22.0308652 | ERR]     in $features) { $regPath = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\
+[2024-09-19 21:43:22.0308652 | ERR]     Image File Execution Options\$feature"; $result = @{FeatureName = $feature; Deb
+[2024-09-19 21:43:22.0408652 | ERR]     ugger = $null; IsValid = $null}; if (Test-Path -Path "$regPath\Debugger") { $re
+[2024-09-19 21:43:22.0408652 | ERR]     sult.Debugger = Get-ItemPropertyValue -Path $regPath -Name Debugger } else { $r
+[2024-09-19 21:43:22.0408652 | ERR]     esult.Debugger = "No Debugger" }; $filePath = "C:\Windows\System32\$feature"; $
+[2024-09-19 21:43:22.0408652 | ERR]     sfcOutput = sfc /VERIFYFILE=$filePath; $sfcOutput = $sfcOutput[5].Split <<<< ("
+[2024-09-19 21:43:22.0408652 | ERR]     `0") -join ""; if ($sfcOutput -like "Windows Resource Protection did not find a
+[2024-09-19 21:43:22.0408652 | ERR]     ny integrity violations.") { $result.IsValid = "Valid" } elseif ($sfcOutput -ma
+[2024-09-19 21:43:22.0408652 | ERR]     tch "Windows Resource Protection could not perform the requested operation") { 
+[2024-09-19 21:43:22.0408652 | ERR]     $result.IsValid = "Error: Could not perform operation" } else { $result.IsValid
+[2024-09-19 21:43:22.0408652 | ERR]      = "File not found or invalid" }; $results += $result }; $customResults = $resu
+[2024-09-19 21:43:22.0408652 | ERR]     lts | ForEach-Object {[PSCustomObject]@{FeatureName = $_.FeatureName; Debugger 
+[2024-09-19 21:43:22.0408652 | ERR]     = $_.Debugger; IsValid = $_.IsValid}}; $customResults | Export-Csv -NoTypeInfor
+[2024-09-19 21:43:22.0408652 | ERR]     mation -Encoding UTF8 -Path "C:\Users\felamos\Desktop\Study\Outputs\Module\Pers
+[2024-09-19 21:43:22.0408652 | ERR]     istence\AccessibilityFeaturesCheck.csv" 
+[2024-09-19 21:43:22.0408652 | ERR]         + CategoryInfo          : InvalidOperation: (Split:String) [], RuntimeExce 
+[2024-09-19 21:43:22.0508652 | ERR]        ption
+[2024-09-19 21:43:22.0508652 | ERR]         + FullyQualifiedErrorId : InvokeMethodOnNull
+[2024-09-19 21:43:22.0508652 | ERR]      
+[2024-09-19 21:43:22.1608654 | ERR]     You cannot call a method on a null-valued expression.
+[2024-09-19 21:43:22.1608654 | ERR]     At line:1 char:623
+[2024-09-19 21:43:22.1608654 | ERR]     + $features = @("sethc.exe", "utilman.exe", "AtBroker.exe", "Narrator.exe", "Ma
+[2024-09-19 21:43:22.1608654 | ERR]     gnify.exe", "DisplaySwitch.exe", "osk.exe"); $results = @(); foreach ($feature 
+[2024-09-19 21:43:22.1608654 | ERR]     in $features) { $regPath = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\
+[2024-09-19 21:43:22.1608654 | ERR]     Image File Execution Options\$feature"; $result = @{FeatureName = $feature; Deb
+[2024-09-19 21:43:22.1608654 | ERR]     ugger = $null; IsValid = $null}; if (Test-Path -Path "$regPath\Debugger") { $re
+[2024-09-19 21:43:22.1608654 | ERR]     sult.Debugger = Get-ItemPropertyValue -Path $regPath -Name Debugger } else { $r
+[2024-09-19 21:43:22.1608654 | ERR]     esult.Debugger = "No Debugger" }; $filePath = "C:\Windows\System32\$feature"; $
+[2024-09-19 21:43:22.1608654 | ERR]     sfcOutput = sfc /VERIFYFILE=$filePath; $sfcOutput = $sfcOutput[5].Split <<<< ("
+[2024-09-19 21:43:22.1608654 | ERR]     `0") -join ""; if ($sfcOutput -like "Windows Resource Protection did not find a
+[2024-09-19 21:43:22.1608654 | ERR]     ny integrity violations.") { $result.IsValid = "Valid" } elseif ($sfcOutput -ma
+[2024-09-19 21:43:22.1608654 | ERR]     tch "Windows Resource Protection could not perform the requested operation") { 
+[2024-09-19 21:43:22.1708654 | ERR]     $result.IsValid = "Error: Could not perform operation" } else { $result.IsValid
+[2024-09-19 21:43:22.1708654 | ERR]      = "File not found or invalid" }; $results += $result }; $customResults = $resu
+[2024-09-19 21:43:22.1708654 | ERR]     lts | ForEach-Object {[PSCustomObject]@{FeatureName = $_.FeatureName; Debugger 
+[2024-09-19 21:43:22.1708654 | ERR]     = $_.Debugger; IsValid = $_.IsValid}}; $customResults | Export-Csv -NoTypeInfor
+[2024-09-19 21:43:22.1708654 | ERR]     mation -Encoding UTF8 -Path "C:\Users\felamos\Desktop\Study\Outputs\Module\Pers
+[2024-09-19 21:43:22.1708654 | ERR]     istence\AccessibilityFeaturesCheck.csv" 
+[2024-09-19 21:43:22.1708654 | ERR]         + CategoryInfo          : InvalidOperation: (Split:String) [], RuntimeExce 
+[2024-09-19 21:43:22.1708654 | ERR]        ption
+[2024-09-19 21:43:22.1708654 | ERR]         + FullyQualifiedErrorId : InvokeMethodOnNull
+[2024-09-19 21:43:22.1808654 | ERR]      
+[2024-09-19 21:43:22.2708656 | ERR]     You cannot call a method on a null-valued expression.
+[2024-09-19 21:43:22.2808656 | ERR]     At line:1 char:623
+[2024-09-19 21:43:22.2808656 | ERR]     + $features = @("sethc.exe", "utilman.exe", "AtBroker.exe", "Narrator.exe", "Ma
+[2024-09-19 21:43:22.2808656 | ERR]     gnify.exe", "DisplaySwitch.exe", "osk.exe"); $results = @(); foreach ($feature 
+[2024-09-19 21:43:22.2808656 | ERR]     in $features) { $regPath = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\
+[2024-09-19 21:43:22.2808656 | ERR]     Image File Execution Options\$feature"; $result = @{FeatureName = $feature; Deb
+[2024-09-19 21:43:22.2808656 | ERR]     ugger = $null; IsValid = $null}; if (Test-Path -Path "$regPath\Debugger") { $re
+[2024-09-19 21:43:22.2808656 | ERR]     sult.Debugger = Get-ItemPropertyValue -Path $regPath -Name Debugger } else { $r
+[2024-09-19 21:43:22.2808656 | ERR]     esult.Debugger = "No Debugger" }; $filePath = "C:\Windows\System32\$feature"; $
+[2024-09-19 21:43:22.2808656 | ERR]     sfcOutput = sfc /VERIFYFILE=$filePath; $sfcOutput = $sfcOutput[5].Split <<<< ("
+[2024-09-19 21:43:22.2808656 | ERR]     `0") -join ""; if ($sfcOutput -like "Windows Resource Protection did not find a
+[2024-09-19 21:43:22.2808656 | ERR]     ny integrity violations.") { $result.IsValid = "Valid" } elseif ($sfcOutput -ma
+[2024-09-19 21:43:22.2808656 | ERR]     tch "Windows Resource Protection could not perform the requested operation") { 
+[2024-09-19 21:43:22.2808656 | ERR]     $result.IsValid = "Error: Could not perform operation" } else { $result.IsValid
+[2024-09-19 21:43:22.2808656 | ERR]      = "File not found or invalid" }; $results += $result }; $customResults = $resu
+[2024-09-19 21:43:22.2808656 | ERR]     lts | ForEach-Object {[PSCustomObject]@{FeatureName = $_.FeatureName; Debugger 
+[2024-09-19 21:43:22.2808656 | ERR]     = $_.Debugger; IsValid = $_.IsValid}}; $customResults | Export-Csv -NoTypeInfor
+[2024-09-19 21:43:22.2808656 | ERR]     mation -Encoding UTF8 -Path "C:\Users\felamos\Desktop\Study\Outputs\Module\Pers
+[2024-09-19 21:43:22.2908656 | ERR]     istence\AccessibilityFeaturesCheck.csv" 
+[2024-09-19 21:43:22.2908656 | ERR]         + CategoryInfo          : InvalidOperation: (Split:String) [], RuntimeExce 
+[2024-09-19 21:43:22.2908656 | ERR]        ption
+[2024-09-19 21:43:22.2908656 | ERR]         + FullyQualifiedErrorId : InvokeMethodOnNull
+[2024-09-19 21:43:22.2908656 | ERR]      
+[2024-09-19 21:43:22.3308656 | INF]   Running C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe: -Command "New-Item -ItemType Directory -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\WMI Providers' | Out-Null; foreach ($NameSpace in 'root\subscription','root\default') { Get-CimInstance -Namespace $NameSpace -Query 'select * from __EventConsumer' | Select @{name='CreatorSID';expression={$_.CreatorSID -join ','}}, Name, SourceName, @{name='InsertionStringTemplates';expression={$_.InsertionStringTemplates -join ','}} | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\WMI Providers\WMI Event Consumers.csv'; Get-CimInstance -Namespace $NameSpace -Query 'select * from __EventFilter' | Select @{name='CreatorSID';expression={$_.CreatorSID -join ','}}, EventNamespace, Name, Query, QueryLanguage | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\WMI Providers\WMI Event Filters.csv'; Get-CimInstance -Namespace $NameSpace -Query 'select * from __FilterToConsumerBinding' | Select @{name='CreatorSID';expression={$_.CreatorSID -join ','}}, Consumer, Filter | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\WMI Providers\WMI Filter Consumer Binders.csv' }"
+[2024-09-19 21:43:22.7008662 | ERR]     The term 'Get-CimInstance' is not recognized as the name of a cmdlet, function,
+[2024-09-19 21:43:22.7008662 | ERR]      script file, or operable program. Check the spelling of the name, or if a path
+[2024-09-19 21:43:22.7008662 | ERR]      was included, verify that the path is correct and try again.
+[2024-09-19 21:43:22.7008662 | ERR]     At line:1 char:198
+[2024-09-19 21:43:22.7008662 | ERR]     + New-Item -ItemType Directory -Path 'C:\Users\felamos\Desktop\Study\Outputs\Mo
+[2024-09-19 21:43:22.7108662 | ERR]     dule\Persistence\WMI Providers' | Out-Null; foreach ($NameSpace in 'root\subscr
+[2024-09-19 21:43:22.7108662 | ERR]     iption','root\default') { Get-CimInstance <<<<  -Namespace $NameSpace -Query 's
+[2024-09-19 21:43:22.7108662 | ERR]     elect * from __EventConsumer' | Select @{name='CreatorSID';expression={$_.Creat
+[2024-09-19 21:43:22.7108662 | ERR]     orSID -join ','}}, Name, SourceName, @{name='InsertionStringTemplates';expressi
+[2024-09-19 21:43:22.7108662 | ERR]     on={$_.InsertionStringTemplates -join ','}} | Export-Csv -Encoding UTF8 -Force 
+[2024-09-19 21:43:22.7108662 | ERR]     -Append -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module
+[2024-09-19 21:43:22.7108662 | ERR]     \Persistence\WMI Providers\WMI Event Consumers.csv'; Get-CimInstance -Namespace
+[2024-09-19 21:43:22.7108662 | ERR]      $NameSpace -Query 'select * from __EventFilter' | Select @{name='CreatorSID';e
+[2024-09-19 21:43:22.7108662 | ERR]     xpression={$_.CreatorSID -join ','}}, EventNamespace, Name, Query, QueryLanguag
+[2024-09-19 21:43:22.7208662 | ERR]     e | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path 'C:\Users
+[2024-09-19 21:43:22.7208662 | ERR]     \felamos\Desktop\Study\Outputs\Module\Persistence\WMI Providers\WMI Event Filte
+[2024-09-19 21:43:22.7208662 | ERR]     rs.csv'; Get-CimInstance -Namespace $NameSpace -Query 'select * from __FilterTo
+[2024-09-19 21:43:22.7208662 | ERR]     ConsumerBinding' | Select @{name='CreatorSID';expression={$_.CreatorSID -join '
+[2024-09-19 21:43:22.7208662 | ERR]     ,'}}, Consumer, Filter | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInform
+[2024-09-19 21:43:22.7208662 | ERR]     ation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\WMI Prov
+[2024-09-19 21:43:22.7208662 | ERR]     iders\WMI Filter Consumer Binders.csv' }
+[2024-09-19 21:43:22.7208662 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-CimInstance:String) [], Com 
+[2024-09-19 21:43:22.7208662 | ERR]        mandNotFoundException
+[2024-09-19 21:43:22.7208662 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:43:22.7208662 | ERR]      
+[2024-09-19 21:43:22.7408662 | ERR]     The term 'Get-CimInstance' is not recognized as the name of a cmdlet, function,
+[2024-09-19 21:43:22.7408662 | ERR]      script file, or operable program. Check the spelling of the name, or if a path
+[2024-09-19 21:43:22.7408662 | ERR]      was included, verify that the path is correct and try again.
+[2024-09-19 21:43:22.7408662 | ERR]     At line:1 char:614
+[2024-09-19 21:43:22.7408662 | ERR]     + New-Item -ItemType Directory -Path 'C:\Users\felamos\Desktop\Study\Outputs\Mo
+[2024-09-19 21:43:22.7408662 | ERR]     dule\Persistence\WMI Providers' | Out-Null; foreach ($NameSpace in 'root\subscr
+[2024-09-19 21:43:22.7408662 | ERR]     iption','root\default') { Get-CimInstance -Namespace $NameSpace -Query 'select 
+[2024-09-19 21:43:22.7408662 | ERR]     * from __EventConsumer' | Select @{name='CreatorSID';expression={$_.CreatorSID 
+[2024-09-19 21:43:22.7408662 | ERR]     -join ','}}, Name, SourceName, @{name='InsertionStringTemplates';expression={$_
+[2024-09-19 21:43:22.7408662 | ERR]     .InsertionStringTemplates -join ','}} | Export-Csv -Encoding UTF8 -Force -Appen
+[2024-09-19 21:43:22.7408662 | ERR]     d -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persi
+[2024-09-19 21:43:22.7408662 | ERR]     stence\WMI Providers\WMI Event Consumers.csv'; Get-CimInstance <<<<  -Namespace
+[2024-09-19 21:43:22.7408662 | ERR]      $NameSpace -Query 'select * from __EventFilter' | Select @{name='CreatorSID';e
+[2024-09-19 21:43:22.7408662 | ERR]     xpression={$_.CreatorSID -join ','}}, EventNamespace, Name, Query, QueryLanguag
+[2024-09-19 21:43:22.7508662 | ERR]     e | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path 'C:\Users
+[2024-09-19 21:43:22.7508662 | ERR]     \felamos\Desktop\Study\Outputs\Module\Persistence\WMI Providers\WMI Event Filte
+[2024-09-19 21:43:22.7508662 | ERR]     rs.csv'; Get-CimInstance -Namespace $NameSpace -Query 'select * from __FilterTo
+[2024-09-19 21:43:22.7508662 | ERR]     ConsumerBinding' | Select @{name='CreatorSID';expression={$_.CreatorSID -join '
+[2024-09-19 21:43:22.7508662 | ERR]     ,'}}, Consumer, Filter | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInform
+[2024-09-19 21:43:22.7508662 | ERR]     ation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\WMI Prov
+[2024-09-19 21:43:22.7508662 | ERR]     iders\WMI Filter Consumer Binders.csv' }
+[2024-09-19 21:43:22.7508662 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-CimInstance:String) [], Com 
+[2024-09-19 21:43:22.7508662 | ERR]        mandNotFoundException
+[2024-09-19 21:43:22.7508662 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:43:22.7508662 | ERR]      
+[2024-09-19 21:43:22.8008663 | ERR]     The term 'Get-CimInstance' is not recognized as the name of a cmdlet, function,
+[2024-09-19 21:43:22.8008663 | ERR]      script file, or operable program. Check the spelling of the name, or if a path
+[2024-09-19 21:43:22.8008663 | ERR]      was included, verify that the path is correct and try again.
+[2024-09-19 21:43:22.8008663 | ERR]     At line:1 char:965
+[2024-09-19 21:43:22.8008663 | ERR]     + New-Item -ItemType Directory -Path 'C:\Users\felamos\Desktop\Study\Outputs\Mo
+[2024-09-19 21:43:22.8008663 | ERR]     dule\Persistence\WMI Providers' | Out-Null; foreach ($NameSpace in 'root\subscr
+[2024-09-19 21:43:22.8008663 | ERR]     iption','root\default') { Get-CimInstance -Namespace $NameSpace -Query 'select 
+[2024-09-19 21:43:22.8008663 | ERR]     * from __EventConsumer' | Select @{name='CreatorSID';expression={$_.CreatorSID 
+[2024-09-19 21:43:22.8008663 | ERR]     -join ','}}, Name, SourceName, @{name='InsertionStringTemplates';expression={$_
+[2024-09-19 21:43:22.8008663 | ERR]     .InsertionStringTemplates -join ','}} | Export-Csv -Encoding UTF8 -Force -Appen
+[2024-09-19 21:43:22.8008663 | ERR]     d -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persi
+[2024-09-19 21:43:22.8008663 | ERR]     stence\WMI Providers\WMI Event Consumers.csv'; Get-CimInstance -Namespace $Name
+[2024-09-19 21:43:22.8108663 | ERR]     Space -Query 'select * from __EventFilter' | Select @{name='CreatorSID';express
+[2024-09-19 21:43:22.8108663 | ERR]     ion={$_.CreatorSID -join ','}}, EventNamespace, Name, Query, QueryLanguage | Ex
+[2024-09-19 21:43:22.8108663 | ERR]     port-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path 'C:\Users\felam
+[2024-09-19 21:43:22.8108663 | ERR]     os\Desktop\Study\Outputs\Module\Persistence\WMI Providers\WMI Event Filters.csv
+[2024-09-19 21:43:22.8108663 | ERR]     '; Get-CimInstance <<<<  -Namespace $NameSpace -Query 'select * from __FilterTo
+[2024-09-19 21:43:22.8108663 | ERR]     ConsumerBinding' | Select @{name='CreatorSID';expression={$_.CreatorSID -join '
+[2024-09-19 21:43:22.8108663 | ERR]     ,'}}, Consumer, Filter | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInform
+[2024-09-19 21:43:22.8108663 | ERR]     ation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\WMI Prov
+[2024-09-19 21:43:22.8108663 | ERR]     iders\WMI Filter Consumer Binders.csv' }
+[2024-09-19 21:43:22.8108663 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-CimInstance:String) [], Com 
+[2024-09-19 21:43:22.8108663 | ERR]        mandNotFoundException
+[2024-09-19 21:43:22.8208663 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:43:22.8208663 | ERR]      
+[2024-09-19 21:43:22.8508664 | ERR]     The term 'Get-CimInstance' is not recognized as the name of a cmdlet, function,
+[2024-09-19 21:43:22.8508664 | ERR]      script file, or operable program. Check the spelling of the name, or if a path
+[2024-09-19 21:43:22.8508664 | ERR]      was included, verify that the path is correct and try again.
+[2024-09-19 21:43:22.8508664 | ERR]     At line:1 char:198
+[2024-09-19 21:43:22.8608664 | ERR]     + New-Item -ItemType Directory -Path 'C:\Users\felamos\Desktop\Study\Outputs\Mo
+[2024-09-19 21:43:22.8608664 | ERR]     dule\Persistence\WMI Providers' | Out-Null; foreach ($NameSpace in 'root\subscr
+[2024-09-19 21:43:22.8608664 | ERR]     iption','root\default') { Get-CimInstance <<<<  -Namespace $NameSpace -Query 's
+[2024-09-19 21:43:22.8608664 | ERR]     elect * from __EventConsumer' | Select @{name='CreatorSID';expression={$_.Creat
+[2024-09-19 21:43:22.8608664 | ERR]     orSID -join ','}}, Name, SourceName, @{name='InsertionStringTemplates';expressi
+[2024-09-19 21:43:22.8608664 | ERR]     on={$_.InsertionStringTemplates -join ','}} | Export-Csv -Encoding UTF8 -Force 
+[2024-09-19 21:43:22.8608664 | ERR]     -Append -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module
+[2024-09-19 21:43:22.8608664 | ERR]     \Persistence\WMI Providers\WMI Event Consumers.csv'; Get-CimInstance -Namespace
+[2024-09-19 21:43:22.8608664 | ERR]      $NameSpace -Query 'select * from __EventFilter' | Select @{name='CreatorSID';e
+[2024-09-19 21:43:22.8608664 | ERR]     xpression={$_.CreatorSID -join ','}}, EventNamespace, Name, Query, QueryLanguag
+[2024-09-19 21:43:22.8608664 | ERR]     e | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path 'C:\Users
+[2024-09-19 21:43:22.8608664 | ERR]     \felamos\Desktop\Study\Outputs\Module\Persistence\WMI Providers\WMI Event Filte
+[2024-09-19 21:43:22.8608664 | ERR]     rs.csv'; Get-CimInstance -Namespace $NameSpace -Query 'select * from __FilterTo
+[2024-09-19 21:43:22.8708664 | ERR]     ConsumerBinding' | Select @{name='CreatorSID';expression={$_.CreatorSID -join '
+[2024-09-19 21:43:22.8708664 | ERR]     ,'}}, Consumer, Filter | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInform
+[2024-09-19 21:43:22.8708664 | ERR]     ation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\WMI Prov
+[2024-09-19 21:43:22.8708664 | ERR]     iders\WMI Filter Consumer Binders.csv' }
+[2024-09-19 21:43:22.8708664 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-CimInstance:String) [], Com 
+[2024-09-19 21:43:22.8708664 | ERR]        mandNotFoundException
+[2024-09-19 21:43:22.8708664 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:43:22.8708664 | ERR]      
+[2024-09-19 21:43:22.9208665 | ERR]     The term 'Get-CimInstance' is not recognized as the name of a cmdlet, function,
+[2024-09-19 21:43:22.9208665 | ERR]      script file, or operable program. Check the spelling of the name, or if a path
+[2024-09-19 21:43:22.9208665 | ERR]      was included, verify that the path is correct and try again.
+[2024-09-19 21:43:22.9208665 | ERR]     At line:1 char:614
+[2024-09-19 21:43:22.9208665 | ERR]     + New-Item -ItemType Directory -Path 'C:\Users\felamos\Desktop\Study\Outputs\Mo
+[2024-09-19 21:43:22.9208665 | ERR]     dule\Persistence\WMI Providers' | Out-Null; foreach ($NameSpace in 'root\subscr
+[2024-09-19 21:43:22.9208665 | ERR]     iption','root\default') { Get-CimInstance -Namespace $NameSpace -Query 'select 
+[2024-09-19 21:43:22.9308665 | ERR]     * from __EventConsumer' | Select @{name='CreatorSID';expression={$_.CreatorSID 
+[2024-09-19 21:43:22.9308665 | ERR]     -join ','}}, Name, SourceName, @{name='InsertionStringTemplates';expression={$_
+[2024-09-19 21:43:22.9308665 | ERR]     .InsertionStringTemplates -join ','}} | Export-Csv -Encoding UTF8 -Force -Appen
+[2024-09-19 21:43:22.9308665 | ERR]     d -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persi
+[2024-09-19 21:43:22.9308665 | ERR]     stence\WMI Providers\WMI Event Consumers.csv'; Get-CimInstance <<<<  -Namespace
+[2024-09-19 21:43:22.9308665 | ERR]      $NameSpace -Query 'select * from __EventFilter' | Select @{name='CreatorSID';e
+[2024-09-19 21:43:22.9308665 | ERR]     xpression={$_.CreatorSID -join ','}}, EventNamespace, Name, Query, QueryLanguag
+[2024-09-19 21:43:22.9308665 | ERR]     e | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path 'C:\Users
+[2024-09-19 21:43:22.9308665 | ERR]     \felamos\Desktop\Study\Outputs\Module\Persistence\WMI Providers\WMI Event Filte
+[2024-09-19 21:43:22.9408665 | ERR]     rs.csv'; Get-CimInstance -Namespace $NameSpace -Query 'select * from __FilterTo
+[2024-09-19 21:43:22.9408665 | ERR]     ConsumerBinding' | Select @{name='CreatorSID';expression={$_.CreatorSID -join '
+[2024-09-19 21:43:22.9408665 | ERR]     ,'}}, Consumer, Filter | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInform
+[2024-09-19 21:43:22.9408665 | ERR]     ation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\WMI Prov
+[2024-09-19 21:43:22.9408665 | ERR]     iders\WMI Filter Consumer Binders.csv' }
+[2024-09-19 21:43:22.9408665 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-CimInstance:String) [], Com 
+[2024-09-19 21:43:22.9408665 | ERR]        mandNotFoundException
+[2024-09-19 21:43:22.9408665 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:43:22.9408665 | ERR]      
+[2024-09-19 21:43:22.9808665 | ERR]     The term 'Get-CimInstance' is not recognized as the name of a cmdlet, function,
+[2024-09-19 21:43:22.9808665 | ERR]      script file, or operable program. Check the spelling of the name, or if a path
+[2024-09-19 21:43:22.9808665 | ERR]      was included, verify that the path is correct and try again.
+[2024-09-19 21:43:22.9808665 | ERR]     At line:1 char:965
+[2024-09-19 21:43:22.9908666 | ERR]     + New-Item -ItemType Directory -Path 'C:\Users\felamos\Desktop\Study\Outputs\Mo
+[2024-09-19 21:43:22.9908666 | ERR]     dule\Persistence\WMI Providers' | Out-Null; foreach ($NameSpace in 'root\subscr
+[2024-09-19 21:43:22.9908666 | ERR]     iption','root\default') { Get-CimInstance -Namespace $NameSpace -Query 'select 
+[2024-09-19 21:43:22.9908666 | ERR]     * from __EventConsumer' | Select @{name='CreatorSID';expression={$_.CreatorSID 
+[2024-09-19 21:43:22.9908666 | ERR]     -join ','}}, Name, SourceName, @{name='InsertionStringTemplates';expression={$_
+[2024-09-19 21:43:22.9908666 | ERR]     .InsertionStringTemplates -join ','}} | Export-Csv -Encoding UTF8 -Force -Appen
+[2024-09-19 21:43:22.9908666 | ERR]     d -NoTypeInformation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persi
+[2024-09-19 21:43:22.9908666 | ERR]     stence\WMI Providers\WMI Event Consumers.csv'; Get-CimInstance -Namespace $Name
+[2024-09-19 21:43:22.9908666 | ERR]     Space -Query 'select * from __EventFilter' | Select @{name='CreatorSID';express
+[2024-09-19 21:43:22.9908666 | ERR]     ion={$_.CreatorSID -join ','}}, EventNamespace, Name, Query, QueryLanguage | Ex
+[2024-09-19 21:43:22.9908666 | ERR]     port-Csv -Encoding UTF8 -Force -Append -NoTypeInformation -Path 'C:\Users\felam
+[2024-09-19 21:43:22.9908666 | ERR]     os\Desktop\Study\Outputs\Module\Persistence\WMI Providers\WMI Event Filters.csv
+[2024-09-19 21:43:22.9908666 | ERR]     '; Get-CimInstance <<<<  -Namespace $NameSpace -Query 'select * from __FilterTo
+[2024-09-19 21:43:22.9908666 | ERR]     ConsumerBinding' | Select @{name='CreatorSID';expression={$_.CreatorSID -join '
+[2024-09-19 21:43:23.0008666 | ERR]     ,'}}, Consumer, Filter | Export-Csv -Encoding UTF8 -Force -Append -NoTypeInform
+[2024-09-19 21:43:23.0008666 | ERR]     ation -Path 'C:\Users\felamos\Desktop\Study\Outputs\Module\Persistence\WMI Prov
+[2024-09-19 21:43:23.0008666 | ERR]     iders\WMI Filter Consumer Binders.csv' }
+[2024-09-19 21:43:23.0008666 | ERR]         + CategoryInfo          : ObjectNotFound: (Get-CimInstance:String) [], Com 
+[2024-09-19 21:43:23.0008666 | ERR]        mandNotFoundException
+[2024-09-19 21:43:23.0008666 | ERR]         + FullyQualifiedErrorId : CommandNotFoundException
+[2024-09-19 21:43:23.0008666 | ERR]      
+[2024-09-19 21:43:23.0308666 | INF]   Running C:\Windows\System32\schtasks.exe: /Query /V /FO CSV
+[2024-09-19 21:43:23.9608679 | INF] Executed 39 processors in 50.9153 seconds
+[2024-09-19 21:43:23.9608679 | INF] Total execution time: 53.0539 seconds

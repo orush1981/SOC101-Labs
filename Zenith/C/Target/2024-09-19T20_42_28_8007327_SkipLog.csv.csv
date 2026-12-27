@@ -1,0 +1,11 @@
+﻿SourceFile,SourceFileSha1,Reason
+C:\Windows\System32\winevt\logs\Microsoft-Windows-Dhcpv6-Client%4Admin.evtx,036FD2B13DE53227E4EFFE7EC975E96DCA0986CA,Deduped
+C:\Windows\System32\winevt\logs\Microsoft-Windows-EventCollector%4Operational.evtx,11DF1C051A4A82A10303004D343775055A63E662,Deduped
+C:\Windows\System32\winevt\logs\Microsoft-Windows-Forwarding%4Operational.evtx,11DF1C051A4A82A10303004D343775055A63E662,Deduped
+C:\Windows\System32\winevt\logs\Microsoft-Windows-Help%4Operational.evtx,11DF1C051A4A82A10303004D343775055A63E662,Deduped
+C:\Windows\System32\winevt\logs\Microsoft-Windows-Kernel-Power%4Thermal-Operational.evtx,036FD2B13DE53227E4EFFE7EC975E96DCA0986CA,Deduped
+C:\Windows\System32\winevt\logs\Microsoft-Windows-RemoteAssistance%4Admin.evtx,11DF1C051A4A82A10303004D343775055A63E662,Deduped
+C:\Windows\System32\winevt\logs\Microsoft-Windows-WinRM%4Operational.evtx,11DF1C051A4A82A10303004D343775055A63E662,Deduped
+C:\Windows\System32\winevt\logs\Microsoft-Windows-Winsock-WS2HELP%4Operational.evtx,11DF1C051A4A82A10303004D343775055A63E662,Deduped
+C:\Windows\System32\winevt\logs\Microsoft-Windows-Wired-AutoConfig%4Operational.evtx,11DF1C051A4A82A10303004D343775055A63E662,Deduped
+C:\Windows\System32\winevt\logs\Microsoft-Windows-WPD-ClassInstaller%4Operational.evtx,11DF1C051A4A82A10303004D343775055A63E662,Deduped
